@@ -18,25 +18,24 @@ A 9-class Spanish-language Platzi course on personal financial diagnosis with la
 
 ## Chapter / Section Map
 
-| Module / Class | Topic | Vault notes |
-|---|---|---|
-| M1 · 1 | Improving personal finances with AI | [[personal-financial-diagnosis]] |
-| M1 · 2 | Understanding your finances with AI in minutes | [[cash-flow-analysis]] |
-| M1 · 3 | Building a 12-month budget | [[budgeting]] |
-| M1 · 4 | Understanding and building net worth | [[net-worth]] |
-| M2 · 5 | Turning expenses into assets | [[expense-classification]] |
-| M2 · 6 | Financial interview (personal context file) | [[personal-context-file]] |
-| M2 · 7 | Debt simulator with ChatGPT | [[debt-payoff-strategies]] |
-| M2 · 8 | Compound interest and a first portfolio | [[compound-interest]] |
-| M2 · 9 | Building your own AI financial tool | [[ai-financial-tool-design]] |
+| Module / Class | Topic                                          | Vault notes                      |
+| -------------- | ---------------------------------------------- | -------------------------------- |
+| M1 · 1         | Improving personal finances with AI (short introduction) | [[cash-flow-analysis]]           |
+| M1 · 2         | Understanding your finances with AI in minutes | [[cash-flow-analysis]]           |
+| M1 · 3         | Building a 12-month budget                     | [[budgeting]]                    |
+| M1 · 4         | Understanding and building net worth           | [[net-worth]]                    |
+| M2 · 5         | Turning expenses into assets                   | [[expense-classification]]       |
+| M2 · 6         | Financial interview (personal context file)    | [[personal-context-file]]        |
+| M2 · 7         | Debt simulator with ChatGPT                    | [[debt-payoff-strategies]]       |
+| M2 · 8         | Compound interest and a first portfolio        | [[compound-interest]]            |
+| M2 · 9         | Building your own AI financial tool            | [[ai-financial-tool-design]]     |
 
 ---
 
 ## All Topics at a Glance
 
 **Module 1 — Cash flow analyzed with AI**
-- [[personal-financial-diagnosis]] — structuring a full diagnosis from statements, cards, loans, and payroll
-- [[cash-flow-analysis]] — net income, expenses, savings rate, and detecting small recurring spending
+- [[cash-flow-analysis]] — net income, expenses, savings rate, and detecting small recurring spending; also covers class 1's introduction to using AI for personal finance
 - [[budgeting]] — allocating income across 12 months, including irregular costs
 - [[net-worth]] — assets minus liabilities as a snapshot of financial position
 
@@ -75,7 +74,6 @@ No permanent notes have been written from this course yet. Candidates are listed
 
 ## Gaps — Notes Still to Create
 
-- [[personal-financial-diagnosis]] — define the diagnostic steps and the inputs each one needs
 - [[cash-flow-analysis]] — net income, savings rate, and expense detection, derived from a theory source
 - [[budgeting]] — planning with irregular costs; a foundational note is needed first
 - [[net-worth]] — the assets and liabilities definition, with a worked example
