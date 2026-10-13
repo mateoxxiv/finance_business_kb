@@ -100,6 +100,24 @@ Carnegie's core idea is useful and easy to test: people respond to how they feel
 
 ---
 
+## How to Get the Most from the Book
+
+The book's own study guide, paraphrased in English from the Spanish edition. Check against your copy.
+
+1. **Want it badly.** Commit to improving how you deal with people, and remind yourself that this skill shapes your popularity, happiness, and success.
+2. **Read each chapter twice.** Skim first for the overview, then reread slowly before moving on.
+3. **Stop often and ask how.** For each idea, ask when and where you could use it.
+4. **Mark the book.** Underline key ideas and make margin marks so review is faster.
+5. **Review monthly.** Keep the book visible and reread it regularly, because people forget quickly.
+6. **Practice every chance you get.** Principles become habits only through use.
+7. **Make it a game.** Agree on a small penalty each time you catch yourself breaking a principle.
+8. **Review your week.** Ask what mistakes you made, what worked, and what you learned.
+9. **Keep an application journal.** Record names, dates, and results of each attempt.
+
+Some of this matches learning research: spaced review, retrieval practice, and reflection are well supported. The advice to practice is the most evidence-backed part of the book.
+
+---
+
 ## Recommended Resources
 
 Chosen to test Carnegie's claims rather than repeat them.
