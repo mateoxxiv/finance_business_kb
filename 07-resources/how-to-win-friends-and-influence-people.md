@@ -84,6 +84,22 @@ Carnegie's core idea is useful and easy to test: people respond to how they feel
 
 ---
 
+## Recommended Resources
+
+Chosen to test Carnegie's claims rather than repeat them.
+
+**Foundational (rigorous sources)**
+- Robert Cialdini, *Influence: The Psychology of Persuasion* (1984; revised 2021). Experimental evidence on reciprocity, commitment, social proof, and liking. The closest rigorous check on this book.
+- Daniel Kahneman, *Thinking, Fast and Slow* (2011). Cognitive biases that explain why arguments backfire and why framing matters.
+
+**Practical (complements, anecdote-heavy)**
+- Chris Voss, *Never Split the Difference* (2016). Negotiation tactics such as labeling emotions and calibrated questions. Shows how the book's ideas get applied, with mixed evidence.
+
+**Advanced (edge cases and second-order effects)**
+- Robert Cialdini, *Pre-Suasion* (2016). What changes persuasion before the message is delivered, and when the effect breaks down.
+
+---
+
 ## Permanent Notes Created
 
 No permanent notes have been written from this book yet.
