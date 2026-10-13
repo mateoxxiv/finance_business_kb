@@ -16,6 +16,23 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 
 ---
 
+## Stated Objectives
+
+The book's introduction lists eight goals a reader should reach. Paraphrased in English from the Spanish edition:
+
+1. Break out of mental routines and develop new ideas, perspectives, and ambitions.
+2. Make friends quickly and easily.
+3. Increase your popularity.
+4. Get other people to think as you do.
+5. Increase your influence, prestige, and ability to get things done.
+6. Handle complaints, avoid arguments, and keep relationships pleasant.
+7. Become a better speaker and a more cheerful conversationalist.
+8. Arouse enthusiasm among your colleagues.
+
+Most objectives are personal gains. Objective 4 is the most contestable, since it promises to change what others think. We should test whether the book's methods deliver it, and whether they should.
+
+---
+
 ## Chapter / Section Map
 
 | Part | Topic | Vault notes |
