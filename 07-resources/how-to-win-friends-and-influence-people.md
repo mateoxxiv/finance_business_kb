@@ -33,6 +33,22 @@ Most objectives are personal gains. Objective 4 is the most contestable, since i
 
 ---
 
+## Part 1: The Nine Principles
+
+Paraphrased in my own words. Check wording and order against your copy.
+
+1. **Don't criticize, condemn, or complain.** Criticism makes people defensive, so it rarely produces change.
+2. **Give honest and sincere appreciation.** Recognize real strengths and effort.
+3. **Arouse an eager want in the other person.** Connect your request to what they already want.
+4. **Become genuinely interested in other people.** Ask about them and mean it.
+5. **Smile.** A friendly expression signals openness before you say anything.
+6. **Remember names.** A person's name matters to them more than almost any other word.
+7. **Be a good listener.** Encourage others to talk about themselves.
+8. **Talk in terms of the other person's interests.** Frame ideas around what they care about.
+9. **Make the other person feel important, and do it sincerely.** Sincerity is the test: flattery is not the same thing.
+
+---
+
 ## Chapter / Section Map
 
 | Part | Topic | Vault notes |
