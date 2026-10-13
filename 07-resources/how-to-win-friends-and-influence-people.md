@@ -37,27 +37,27 @@ Most objectives are personal gains. Objective 4 is the most contestable, since i
 
 | Part | Topic | Vault notes |
 |---|---|---|
-| 1 | Fundamental techniques in handling people (no criticism, sincere appreciation, arousing eagerness, genuine interest, listening, talking in others' terms) | [[talk-in-terms-of-the-other-persons-interests]] |
-| 2 | Six ways to make people like you (smiling, remembering names, being a good listener, making others feel important) | [[making-people-feel-important]] |
-| 3 | Ways to win people to your way of thinking (avoiding arguments, admitting mistakes, asking questions, seeing their viewpoint) | [[avoid-arguments-in-persuasion]] |
-| 4 | Being a leader (changing behavior without resentment, praising improvement, giving a good reputation to live up to) | [[changing-behavior-without-resentment]] |
+| 1 | Fundamental techniques: nine principles for handling people (no criticism, sincere appreciation, eager wants, genuine interest, smiling, remembering names, listening, talking in others' terms, making them feel important) | [[talk-in-terms-of-the-other-persons-interests]] |
+| 2 | Six ways to make people like you | [[making-people-feel-important]] |
+| 3 | Ways to win people to your way of thinking | [[avoid-arguments-in-persuasion]] |
+| 4 | Nine suggestions for being a leader (praise first, correct indirectly, let people save face, praise improvement, give a good reputation to live up to) | [[changing-behavior-without-resentment]] |
 
-<!-- Part-level map written from the book's structure. Check chapter titles against your copy before we read. -->
+<!-- Counts from memory of the book's structure: Part 1 nine principles, Part 2 six, Part 3 twelve ways, Part 4 nine suggestions. Verify against your copy before we read. -->
 
 ---
 
 ## All Topics at a Glance
 
-**Part 1 — Fundamental techniques in handling people**
+**Part 1 — Nine principles for handling people**
 - [[talk-in-terms-of-the-other-persons-interests]] — shaping what you say around what the other person wants
 
-**Part 2 — Ways to make people like you**
+**Part 2 — Six ways to make people like you**
 - [[making-people-feel-important]] — giving sincere recognition so people feel valued
 
 **Part 3 — Ways to win people to your way of thinking**
 - [[avoid-arguments-in-persuasion]] — why arguing rarely changes minds
 
-**Part 4 — Being a leader**
+**Part 4 — Nine suggestions for being a leader**
 - [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
 
 ---
