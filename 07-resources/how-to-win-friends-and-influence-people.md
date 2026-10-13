@@ -1,0 +1,81 @@
+---
+tags:
+  - status/seed
+  - literature
+type: book
+domain: professional-relationships
+sources:
+  - "Carnegie, D. (1936). How to Win Friends and Influence People. Simon & Schuster."
+author: "Dale Carnegie"
+date_read: ""
+---
+
+## Summary
+
+A 1936 self-help book, based on Carnegie's adult-education courses, on how to build good relationships and persuade people without arguing. Its central claim is that most influence comes from showing genuine interest in others, not from winning debates. It is organized in four parts: handling people, making people like you, winning people to your way of thinking, and leadership. It matters for this vault as the classic starting point for the professional-relationships area, and as a source of hypotheses to test against stronger evidence.
+
+---
+
+## Chapter / Section Map
+
+| Part | Topic | Vault notes |
+|---|---|---|
+| 1 | Fundamental techniques in handling people (no criticism, sincere appreciation, arousing eagerness, genuine interest, listening, talking in others' terms) | [[talk-in-terms-of-the-other-persons-interests]] |
+| 2 | Six ways to make people like you (smiling, remembering names, being a good listener, making others feel important) | [[making-people-feel-important]] |
+| 3 | Ways to win people to your way of thinking (avoiding arguments, admitting mistakes, asking questions, seeing their viewpoint) | [[avoid-arguments-in-persuasion]] |
+| 4 | Being a leader (changing behavior without resentment, praising improvement, giving a good reputation to live up to) | [[changing-behavior-without-resentment]] |
+
+<!-- Part-level map written from the book's structure. Check chapter titles against your copy before we read. -->
+
+---
+
+## All Topics at a Glance
+
+**Part 1 — Fundamental techniques in handling people**
+- [[talk-in-terms-of-the-other-persons-interests]] — shaping what you say around what the other person wants
+
+**Part 2 — Ways to make people like you**
+- [[making-people-feel-important]] — giving sincere recognition so people feel valued
+
+**Part 3 — Ways to win people to your way of thinking**
+- [[avoid-arguments-in-persuasion]] — why arguing rarely changes minds
+
+**Part 4 — Being a leader**
+- [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
+
+---
+
+## Key Takeaways
+
+1. Criticism, condemnation, and complaints usually make people defensive, so they rarely produce lasting change.
+2. Sincere appreciation and genuine interest in the other person are the book's main tools for building trust.
+3. Persuasion works better when the other person reaches the conclusion themselves than when you argue for it.
+4. Admitting your own mistakes early tends to lower the other person's guard.
+5. Evidence is mostly anecdotal. Treat each principle as a hypothesis, and check it against rigorous sources (see Gaps).
+
+---
+
+## My Thoughts
+
+Carnegie's core idea is useful and easy to test: people respond to how they feel about the exchange, not only to the logic. The weakness is the evidence. The chapters rely on stories from his courses and famous figures, with few controlled comparisons, and some advice (never criticize) is too absolute, since feedback is sometimes necessary. Some principles have support from other research. For example, Robert Cialdini's *Influence* (1984) documents reciprocity and social proof experimentally. Before we read, the question to keep in mind is which principles hold up outside the book's examples, and which ones depend on the storytelling.
+
+---
+
+## Quotes / Important Passages
+
+<!-- Add passages after reading. Keep any quote under 15 words, with page and chapter. -->
+
+---
+
+## Permanent Notes Created
+
+No permanent notes have been written from this book yet.
+
+## Gaps — Notes Still to Create
+
+- [[talk-in-terms-of-the-other-persons-interests]] — the principle in its own words, with a worked example from a negotiation
+- [[making-people-feel-important]] — sincere recognition versus flattery, with criteria to tell them apart
+- [[avoid-arguments-in-persuasion]] — why arguments harden positions, grounded in evidence from persuasion research
+- [[reciprocity]] — the mechanism behind "give first," from a rigorous source such as Cialdini
+- [[social-proof]] — how people use others' behavior as evidence, from the same source
+- [[criticism-and-feedback]] — when corrective feedback is necessary, and how to deliver it well
