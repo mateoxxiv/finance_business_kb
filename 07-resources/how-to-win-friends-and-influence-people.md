@@ -84,6 +84,27 @@ Carnegie's core idea is useful and easy to test: people respond to how they feel
 
 ---
 
+## Part 1 Reading Notes
+
+### Chapter 1: Don't criticize (Rule 1)
+
+The chapter opens with the book's lesson on criticism. Carnegie uses cases where people justified themselves instead of admitting fault: a notorious criminal who saw himself as misunderstood, a politician who blamed his rival, and a secretary of the interior who never accepted responsibility for a bribery scandal. Each case shows the same pattern: criticism makes the other person defensive, so they argue for their position rather than change it.
+
+Key ideas, in my own words:
+- Criticism rarely changes behavior and often breeds resentment that lasts for years.
+- People defend their self-image. When you attack it, they protect it.
+- Better results come from understanding why someone acted as they did, and from speaking first about your own mistakes.
+- Carnegie describes a safety manager who got better compliance with helmet rules by asking about the problem, not by scolding.
+- Lincoln wrote a sharp letter to a general who had let a victory slip away, then did not send it. Carnegie uses this to argue that restraint serves you better than a rebuke.
+
+**Rule 1 (book's wording, paraphrased):** Don't criticize, condemn, or complain.
+
+**Evidence check:** Most cases are anecdotes, and some are unverified. The Lincoln letter is documented: it was found among his papers after his death. Carnegie's claim that "99 out of 100" people never blame themselves is a number with no source. The claim that criticism "never" produces lasting change is too strong. Feedback is sometimes needed. The defensible version is that criticism often backfires, and that it works best when the other person feels respected and can keep their self-image.
+
+**Question to test:** When did a correction you gave actually change someone's behavior, and what did you do differently from the times it failed?
+
+---
+
 ## How to Get the Most from the Book
 
 The book's own study guide, paraphrased in English from the Spanish edition. Check against your copy.
