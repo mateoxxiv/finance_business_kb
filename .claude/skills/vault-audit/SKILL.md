@@ -64,6 +64,13 @@ Links are resolved against the whole vault, so a note in scope can link to anyth
 - Permanent Notes Created has at least one link.
 - Course notes include a "Role in the vault" caveat.
 
+**Chapter notes** (from `templates/chapter-note.md`, `type: chapter`, in a book's subfolder of `07-resources/`):
+- Frontmatter has exactly the literature keys plus `book`, `part`, `chapter`.
+- Tags include `literature`, `chapter`, and one status tag. `book` is a `[[link]]` to the hub note. `part` and `chapter` are whole numbers.
+- `sources` has a URL or a `[[link]]`. `date_read` is a real past date.
+- Sections are Summary, Key Ideas, Rule, Evidence Check, Question to Test, Links (an optional Quotes section is allowed). Summary is 2 to 4 sentences. Links has at least one link. At most 70 lines.
+- Warning: the hub's Chapter / Section Map does not link to the chapter note.
+
 ## 4. Report
 
 Present the script output as-is, grouped by file. Then add:

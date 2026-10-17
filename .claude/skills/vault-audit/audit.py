@@ -39,13 +39,15 @@ PERMANENT_DOMAINS = {"personal-finance", "corporate-finance", "business", "profe
 DECISION_DOMAINS = {"corporate-finance", "personal-finance", "business", "professional-relationships",
                     "personal-relationships", "ai-applied"}
 LITERATURE_DOMAINS = PERMANENT_DOMAINS
-LITERATURE_TYPES = {"book", "article", "report", "course", "paper", "video"}
+LITERATURE_TYPES = {"book", "article", "report", "course", "paper", "video", "chapter"}
 STATUS_VALUES = {"seed", "growing", "evergreen"}
 DECISION_STATUS = {"open", "reviewed"}
 REVERSIBILITY = {"one-way", "two-way"}
 
 PERMANENT_KEYS = {"tags", "related", "domain", "sources"}
 LITERATURE_KEYS = {"tags", "type", "domain", "sources", "author", "date_read"}
+CHAPTER_KEYS = LITERATURE_KEYS | {"book", "part", "chapter"}
+CHAPTER_SECTIONS = ["Summary", "Key Ideas", "Rule", "Evidence Check", "Question to Test", "Links"]
 DECISION_KEYS = {"tags", "domain", "decided", "review_by", "reversibility"}
 PERMANENT_SECTIONS = ["Intuition", "Mechanics", "In Practice", "Exercises"]
 DECISION_SECTIONS = ["Question", "Options", "Criteria", "Assumptions", "Decision", "What Would Change My Mind"]
@@ -308,11 +310,25 @@ def check_permanent(note: Note, rep: Report) -> None:
         else:
             rep.add(note, "WARN", start, "code", "code block in a note; notes are code-free unless requested")
 
+    check_length(note, rep)
+
+
+def check_length(note: Note, rep: Report) -> None:
     count = len(note.lines)
     if count > MAX_NOTE_LINES:
         rep.add(note, "FAIL", 1, "length", f"{count} lines; max {MAX_NOTE_LINES}")
     elif count > MAX_NOTE_LINES - 10:
         rep.add(note, "WARN", 1, "length", f"{count} lines; close to the {MAX_NOTE_LINES}-line limit")
+
+
+def check_date_read(note: Note, rep: Report, today: date) -> None:
+    raw_date = scalar(note, "date_read")
+    try:
+        d = datetime.strptime(raw_date, "%Y-%m-%d").date()
+        if d > today:
+            rep.add(note, "FAIL", note.fm["date_read"]["line"], "date", f"date_read {raw_date} is in the future")
+    except ValueError:
+        rep.add(note, "FAIL", note.fm["date_read"]["line"], "date", f"date_read '{raw_date}' must be YYYY-MM-DD")
 
 
 def check_decision(note: Note, rep: Report) -> None:
@@ -375,14 +391,7 @@ def check_literature(note: Note, rep: Report, today: date) -> None:
         rep.add(note, "FAIL", fm["sources"]["line"], "sources", "sources needs a source URL")
     if not scalar(note, "author"):
         rep.add(note, "FAIL", fm["author"]["line"], "author", "author is empty")
-
-    raw_date = scalar(note, "date_read")
-    try:
-        d = datetime.strptime(raw_date, "%Y-%m-%d").date()
-        if d > today:
-            rep.add(note, "FAIL", fm["date_read"]["line"], "date", f"date_read {raw_date} is in the future")
-    except ValueError:
-        rep.add(note, "FAIL", fm["date_read"]["line"], "date", f"date_read '{raw_date}' must be YYYY-MM-DD")
+    check_date_read(note, rep, today)
 
     book_like = ltype in {"book", "course"}
     required = ["Summary"]
@@ -414,6 +423,62 @@ def check_literature(note: Note, rep: Report, today: date) -> None:
     if ltype == "course" and "Role in the vault" not in "\n".join(note.lines):
         rep.add(note, "FAIL", 1, "course-caveat",
                 "course notes need a 'Role in the vault' caveat (practical courses are implementation companions)")
+
+
+def check_chapter(note: Note, rep: Report, today: date, literature_by_stem: dict[str, Note]) -> None:
+    """Chapter notes: one chapter of a book or course, linked from the hub literature note."""
+    fm = note.fm
+    for key in sorted(CHAPTER_KEYS - fm.keys()):
+        rep.add(note, "FAIL", 1, "frontmatter", f"missing key '{key}'")
+    for key in sorted(fm.keys() - CHAPTER_KEYS):
+        rep.add(note, "FAIL", fm[key]["line"], "frontmatter", f"unexpected key '{key}'")
+    if CHAPTER_KEYS - fm.keys():
+        return
+
+    tag_values = {v for v, _ in items(note, "tags")}
+    for tag in ("literature", "chapter"):
+        if tag not in tag_values:
+            rep.add(note, "FAIL", fm["tags"]["line"], "tags", f"chapter note needs the '{tag}' tag")
+    check_status_and_domain(note, rep, LITERATURE_DOMAINS)
+
+    book = WIKILINK.fullmatch(scalar(note, "book"))
+    if not book:
+        rep.add(note, "FAIL", fm["book"]["line"], "book", "book must be a [[link]] to the hub literature note")
+    for key in ("part", "chapter"):
+        if not scalar(note, key).isdigit():
+            rep.add(note, "FAIL", fm[key]["line"], key, f"{key} must be a whole number")
+
+    if not any(v.startswith(("http://", "https://")) or WIKILINK.search(v) for v, _ in items(note, "sources")):
+        rep.add(note, "FAIL", fm["sources"]["line"], "sources", "sources needs a URL or a [[link]] to the hub")
+    if not scalar(note, "author"):
+        rep.add(note, "FAIL", fm["author"]["line"], "author", "author is empty")
+    check_date_read(note, rep, today)
+
+    actual = [s[0] for s in note.secs if s[0] != "Quotes"]
+    if actual != CHAPTER_SECTIONS:
+        line = note.secs[0][1] if note.secs else 1
+        rep.add(note, "FAIL", line, "sections", f"sections must be {CHAPTER_SECTIONS} in order; found {actual}")
+
+    summ = section(note, "Summary")
+    if summ:
+        k = sentence_count(" ".join(t for _, t in summ[2] if t.strip()))
+        if not 2 <= k <= 4:
+            rep.add(note, "FAIL", summ[1], "summary", f"Summary must be 2-4 sentences; found {k}")
+
+    links = section(note, "Links")
+    if links and not any(WIKILINK.search(t) for _, t in links[2]):
+        rep.add(note, "FAIL", links[1], "links", "Links needs at least one [[link]]")
+
+    check_length(note, rep)
+
+    if book:
+        hub = literature_by_stem.get(book.group(1).split("|")[0].strip().lower())
+        hub_map = section(hub, "Chapter / Section Map") if hub else None
+        stem = note.path.stem.lower()
+        if hub_map and not any(stem in {m.group(1).split("|")[0].strip().lower() for m in WIKILINK.finditer(t)}
+                               for _, t in hub_map[2]):
+            rep.add(note, "WARN", fm["book"]["line"], "hub",
+                    f"hub [[{book.group(1)}]] does not link to this chapter in its Chapter / Section Map")
 
 
 def check_location(note: Note, rep: Report) -> None:
@@ -504,6 +569,7 @@ def main() -> int:
     names = {p.stem.lower() for p in VAULT.rglob("*") if p.suffix in {".md", ".py"} and not skipped(p)}
     incoming = build_incoming()
     permanent_by_stem = {n.path.stem.lower(): n for n in all_notes if n.kind == "permanent"}
+    literature_by_stem = {n.path.stem.lower(): n for n in all_notes if n.kind == "literature"}
     today = date.today()
     rep = Report()
 
@@ -529,6 +595,8 @@ def main() -> int:
         elif note.kind == "decision":
             check_decision_location(note, rep)
             check_decision(note, rep)
+        elif scalar(note, "type") == "chapter":
+            check_chapter(note, rep, today, literature_by_stem)
         else:
             check_literature(note, rep, today)
         check_links(note, rep, names)

@@ -18,7 +18,8 @@ The argument can be a URL, a title, or a topic to search for. Follow CLAUDE.md.
    - Extract 3-5 key takeaways.
    - In "My Thoughts", judge the evidence: is the claim backed by data, or anecdotal? Flag anecdote-driven advice clearly.
    - For books and courses, fill the Chapter Map and All Topics at a Glance sections.
-   - Save in `07-resources/`.
+   - Save in `07-resources/`. For books and courses, save the hub note in its own subfolder, `07-resources/<book-slug>/<book-slug>.md`.
+   - For books and courses, add one chapter note per chapter as it is read, from `templates/chapter-note.md`, in the same subfolder. Name it `<short-prefix>-pX-chYY-<topic>.md` (for example `carnegie-p1-ch01-dont-criticize.md`). Link it from the hub's Chapter / Section Map and All Topics at a Glance. Never put chapter content in the hub.
 
 3. **Identify permanent notes**: list 1-3 atomic concepts from the takeaways under "Permanent Notes Created", as links even if the notes do not exist yet.
 

@@ -56,7 +56,7 @@ finance_bussines/
 ### Note Types
 
 1. **Fleeting notes** (`00-inbox/`): quick captures. Process within 48 hours into permanent notes or discard.
-2. **Literature notes** (`07-resources/`): summaries of external sources. Always include source link and date. Template: `templates/literature-note.md`. Skip "Chapter / Class Map" and "All Topics at a Glance" for articles, reports, and videos.
+2. **Literature notes** (`07-resources/`): summaries of external sources. Always include source link and date. Template: `templates/literature-note.md`. Skip "Chapter / Class Map" and "All Topics at a Glance" for articles, reports, and videos. Books and courses use a hub note in `07-resources/<book-slug>/` plus one chapter note per chapter (template: `templates/chapter-note.md`, max ~70 lines), so the hub stays short.
 3. **Permanent notes** (folders `01` to `04` and `08`): atomic, one concept per note. Template: `templates/permanent-note.md`.
 4. **Decision records** (`05-decisions/`): a choice, its options, criteria, assumptions, and a review date. Template: `templates/decision-record.md`.
 5. **Project notes** (`06-projects/`): case analyses, plans, and lessons learned.
