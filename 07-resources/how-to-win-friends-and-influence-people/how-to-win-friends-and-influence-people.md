@@ -1,0 +1,85 @@
+---
+tags:
+  - status/seed
+  - literature
+type: book
+domain: professional-relationships
+sources:
+  - "Carnegie, D. (1936). How to Win Friends and Influence People. Simon & Schuster."
+author: "Dale Carnegie"
+date_read: ""
+---
+
+## Summary
+
+A 1936 self-help book, based on Carnegie's adult-education courses, on how to build good relationships and persuade people without arguing. Its central claim is that most influence comes from showing genuine interest in others, not from winning debates. It is organized in four parts: handling people, making people like you, winning people to your way of thinking, and leadership. It matters for this vault as the classic starting point for the professional-relationships area, and as a source of hypotheses to test against stronger evidence.
+
+---
+
+## Chapter / Section Map
+
+| Part · Ch | Topic | Chapter note | Vault notes |
+|---|---|---|---|
+| Intro | Objectives and how to study the book | [[carnegie-00-how-to-use-this-book]] | — |
+| 1 · 1 | Don't criticize, condemn, or complain | [[carnegie-p1-ch01-dont-criticize]] | [[criticism-and-feedback]] |
+| 1 · 2 | Give honest and sincere appreciation | [[carnegie-p1-ch02-sincere-appreciation]] | [[making-people-feel-important]] |
+| 1 · 3+ | Rest of Part 1: fundamental techniques for handling people (not read yet) | — | [[talk-in-terms-of-the-other-persons-interests]] |
+| 2 | Six ways to make people like you (not read yet) | — | — |
+| 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
+| 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
+
+Rows for unread parts come from memory of the book's structure. Verify them against your copy as we read.
+
+---
+
+## All Topics at a Glance
+
+**Introduction**
+- [[carnegie-00-how-to-use-this-book]] — the eight stated objectives and the nine-step study method
+
+**Part 1 — Fundamental techniques for handling people**
+- [[carnegie-p1-ch01-dont-criticize]] — why criticism makes people defensive instead of changing them
+- [[carnegie-p1-ch02-sincere-appreciation]] — the need to feel important, and appreciation versus flattery
+
+---
+
+## Key Takeaways
+
+1. Criticism, condemnation, and complaints usually make people defensive, so they rarely produce lasting change.
+2. Sincere appreciation and genuine interest in the other person are the book's main tools for building trust.
+3. Persuasion works better when the other person reaches the conclusion themselves than when you argue for it.
+4. Admitting your own mistakes early tends to lower the other person's guard.
+5. Evidence is mostly anecdotal. Treat each principle as a hypothesis, and check it against rigorous sources (listed in Gaps).
+
+---
+
+## My Thoughts
+
+Carnegie's core idea is useful and easy to test: people respond to how they feel about the exchange, not only to the logic. The weakness is the evidence. The chapters rely on stories from his courses and famous figures, with few controlled comparisons, and some advice (never criticize) is too absolute, since feedback is sometimes necessary. The question to keep in mind is which principles hold up outside the book's examples, and which ones depend on the storytelling.
+
+Read next to test the claims:
+- **Foundational:** Robert Cialdini, *Influence* (1984; revised 2021), with experimental evidence on reciprocity, commitment, social proof, and liking. Daniel Kahneman, *Thinking, Fast and Slow* (2011), on the biases behind why arguments backfire.
+- **Practical:** Chris Voss, *Never Split the Difference* (2016), negotiation tactics such as labeling emotions. Anecdote-heavy.
+- **Advanced:** Robert Cialdini, *Pre-Suasion* (2016), on what shapes persuasion before the message, and when it breaks down.
+
+---
+
+## Quotes / Important Passages
+
+None recorded here. Quotes go in the chapter notes, each under 15 words.
+
+---
+
+## Permanent Notes Created
+
+No permanent notes have been written from this book yet.
+
+## Gaps — Notes Still to Create
+
+- [[criticism-and-feedback]] — when corrective feedback is necessary, and how to deliver it well
+- [[making-people-feel-important]] — sincere recognition versus flattery, with criteria to tell them apart
+- [[talk-in-terms-of-the-other-persons-interests]] — the principle in its own words, with a worked example from a negotiation
+- [[avoid-arguments-in-persuasion]] — why arguments harden positions, grounded in evidence from persuasion research
+- [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
+- [[reciprocity]] — the mechanism behind "give first," from a rigorous source such as Cialdini
+- [[social-proof]] — how people use others' behavior as evidence, from the same source
