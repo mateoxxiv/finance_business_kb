@@ -105,6 +105,24 @@ Key ideas, in my own words:
 
 ---
 
+### Chapter 2: Give sincere appreciation (Rule 2)
+
+The chapter argues that the only reliable way to get someone to do something is to give them something they want. Carnegie lists common human wants (health, food, sleep, money, security for family, a sense of importance) and says most are met, but the wish to feel important is often left unmet. He credits the idea to psychologists and philosophers, then gives examples of people who were motivated by praise rather than criticism.
+
+Key ideas, in my own words:
+- People want to feel important, and recognition meets that need more reliably than correction does.
+- Specific, sincere praise changes behavior. Examples in the chapter include a boss who praised instead of scolding, and a manager who praised a worker's partial success in front of others.
+- A small gesture, such as praising a partner's effort in a concrete way, can change a relationship.
+- Flattery is different from appreciation. Flattery is insincere and self-serving, and people eventually see through it. Appreciation is specific, true, and focused on the other person.
+
+**Rule 2 (book's wording, paraphrased):** Give honest and sincere appreciation.
+
+**Evidence check:** The list of human wants is Carnegie's own, with no source. He attributes the "desire to be important" to John Dewey, which is roughly correct. He attributes a sexual-drive reading to Freud, which misstates Freud. Most stories are anecdotes. Carnegie himself says the "farmer feeds hay" story is invented. The Stevie Wonder anecdote comes from a radio host, not from research. The strongest support is the general finding that praise and recognition can motivate, though research on praise is mixed and depends on whether it is specific and earned.
+
+**Question to test:** When someone praised you, did it feel sincere, and what made it so? How would you tell whether your own praise is flattery?
+
+---
+
 ## How to Get the Most from the Book
 
 The book's own study guide, paraphrased in English from the Spanish edition. Check against your copy.
