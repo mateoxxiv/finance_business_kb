@@ -41,4 +41,5 @@ When someone praised you, did it feel sincere, and what made it so? How would yo
 
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to
 - [[carnegie-p1-ch01-dont-criticize]] — previous chapter, the negative side of the same idea
+- [[carnegie-p1-ch03-arouse-an-eager-want]] — next chapter, influence through what the other person wants
 - Concept to extract later: making people feel important (listed in the hub's Gaps)

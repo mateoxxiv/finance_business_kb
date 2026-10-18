@@ -23,12 +23,12 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | Intro | Objectives and how to study the book | [[carnegie-00-how-to-use-this-book]] | — |
 | 1 · 1 | Don't criticize, condemn, or complain | [[carnegie-p1-ch01-dont-criticize]] | [[criticism-and-feedback]] |
 | 1 · 2 | Give honest and sincere appreciation | [[carnegie-p1-ch02-sincere-appreciation]] | [[making-people-feel-important]] |
-| 1 · 3+ | Rest of Part 1: fundamental techniques for handling people (not read yet) | — | [[talk-in-terms-of-the-other-persons-interests]] |
+| 1 · 3 | Arouse an eager want (end of Part 1) | [[carnegie-p1-ch03-arouse-an-eager-want]] | [[talk-in-terms-of-the-other-persons-interests]] |
 | 2 | Six ways to make people like you (not read yet) | — | — |
 | 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
-Rows for unread parts come from memory of the book's structure. Verify them against your copy as we read.
+Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts come from memory of the book's structure. Verify them against your copy as we read.
 
 ---
 
@@ -40,6 +40,7 @@ Rows for unread parts come from memory of the book's structure. Verify them agai
 **Part 1 — Fundamental techniques for handling people**
 - [[carnegie-p1-ch01-dont-criticize]] — why criticism makes people defensive instead of changing them
 - [[carnegie-p1-ch02-sincere-appreciation]] — the need to feel important, and appreciation versus flattery
+- [[carnegie-p1-ch03-arouse-an-eager-want]] — influence by talking about what the other person wants; Part 1 recap of its three rules
 
 ---
 
