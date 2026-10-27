@@ -24,7 +24,8 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | 1 · 1 | Don't criticize, condemn, or complain | [[carnegie-p1-ch01-dont-criticize]] | [[criticism-and-feedback]] |
 | 1 · 2 | Give honest and sincere appreciation | [[carnegie-p1-ch02-sincere-appreciation]] | [[making-people-feel-important]] |
 | 1 · 3 | Arouse an eager want (end of Part 1) | [[carnegie-p1-ch03-arouse-an-eager-want]] | [[talk-in-terms-of-the-other-persons-interests]] |
-| 2 | Six ways to make people like you (not read yet) | — | — |
+| 2 · 1 | Become genuinely interested in other people | [[carnegie-p2-ch01-become-genuinely-interested]] | [[genuine-interest-in-others]] |
+| 2 · 2–6 | Remaining five ways to make people like you (not read yet) | — | — |
 | 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
@@ -41,6 +42,9 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 - [[carnegie-p1-ch01-dont-criticize]] — why criticism makes people defensive instead of changing them
 - [[carnegie-p1-ch02-sincere-appreciation]] — the need to feel important, and appreciation versus flattery
 - [[carnegie-p1-ch03-arouse-an-eager-want]] — influence by talking about what the other person wants; Part 1 recap of its three rules
+
+**Part 2 — Six ways to make people like you**
+- [[carnegie-p2-ch01-become-genuinely-interested]] — Rule 1: genuine interest in others, and why it builds more friends than self-promotion
 
 ---
 
@@ -82,5 +86,6 @@ No permanent notes have been written from this book yet.
 - [[talk-in-terms-of-the-other-persons-interests]] — the principle in its own words, with a worked example from a negotiation
 - [[avoid-arguments-in-persuasion]] — why arguments harden positions, grounded in evidence from persuasion research
 - [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
+- [[genuine-interest-in-others]] — Rule 1 in its own words, with a test for sincere versus performed interest
 - [[reciprocity]] — the mechanism behind "give first," from a rigorous source such as Cialdini
 - [[social-proof]] — how people use others' behavior as evidence, from the same source
