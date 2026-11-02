@@ -23,7 +23,7 @@ Each module has its own chapter note in this folder. Tools (prompts) are saved i
 | Module | Topic | Chapter note | Tool | Vault notes |
 |---|---|---|---|---|
 | 1 (classes 1–4) | Cash flow analyzed with AI, budget, net worth introduction | [[platzi-m1-financial-diagnosis]] | [[personal-finance-analyzer-prompt]] | [[cash-flow-analysis]], [[budgeting]], [[net-worth]] |
-| 2 (classes 5–9) | Expenses as assets, personal context file, debt, compound interest, building a tool | — (not read in full) | — | [[expense-classification]], [[debt-payoff-strategies]], [[compound-interest]] |
+| 2 | One-month diagnosis with a Markdown guide, metrics, alerts, and ant expenses | [[platzi-m2-diagnosis-with-markdown]] | [[personal-finance-analyzer-prompt]] | [[expense-classification]], [[debt-payoff-strategies]], [[compound-interest]] |
 | 3 | 12-month projected cash flow with an LLM | [[platzi-m3-cash-flow-projection]] | [[personal-finance-projection-prompt]] | [[projected-personal-cash-flow]] |
 | 4 | Not read yet | — | — | — |
 | 5 | Net worth and liquid net worth | [[platzi-m5-net-worth]] | [[personal-finance-net-worth-prompt]] | [[net-worth]] |
@@ -39,7 +39,10 @@ Modules 1 and 2 were captured earlier from the course map (classes 1–9) and no
 - [[platzi-m1-financial-diagnosis]] — why money feels out of control, the diagnosis with AI, cash flow and net worth definitions, and the reality check
 - [[personal-finance-analyzer-prompt]] — the class 2 prompt for diagnosing one month of statements
 
-**Module 2 — Expenses, debt, and compound interest** (not read in full)
+**Module 2 — One-month diagnosis with a Markdown guide**
+- [[platzi-m2-diagnosis-with-markdown]] — the documents to upload, the metrics and alerts, ant expenses, and privacy
+
+**Module 2 classes 5–9 (expenses, debt, compound interest)** — not read in full
 
 **Module 3 — Projection**
 - [[platzi-m3-cash-flow-projection]] — projecting 12 months of cash flow with an LLM, and its indicators
