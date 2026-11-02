@@ -1,4 +1,4 @@
-**Source:** Platzi, *Curso de Finanzas Personales con Inteligencia Artificial*, module 3 (12-month projection). This is my own English rewrite of the course prompt, saved as a working tool. It runs in the same chat where you already uploaded your statements and built the diagnosis. Concept note: [[projected-personal-cash-flow]].
+**Source:** Platzi, *Curso de Finanzas Personales con Inteligencia Artificial*, module 3 (12-month projection). This is my own English rewrite of the course prompt, saved as a working tool. It runs in the same chat where you already uploaded your statements and built the diagnosis. Module note: [[platzi-m3-cash-flow-projection]]. Concept note: [[projected-personal-cash-flow]].
 
 **Status:** tool, not a permanent note. Revise it after testing with real statements.
 

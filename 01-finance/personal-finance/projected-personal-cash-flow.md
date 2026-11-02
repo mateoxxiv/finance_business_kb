@@ -10,7 +10,7 @@ related:
   - "[[expense-classification]]"
 domain: personal-finance
 sources:
-  - "Platzi, Curso de Finanzas Personales con Inteligencia Artificial, module 3 (practical source, secondary; see [[platzi-personal-finance-ai]])"
+  - "Platzi, Curso de Finanzas Personales con Inteligencia Artificial, module 3 (practical source, secondary; see [[platzi-m3-cash-flow-projection]])"
 ---
 
 > **TL;DR** — A projected personal cash flow estimates, month by month, the money coming in and going out over the next year, so you can see a deficit before it happens.

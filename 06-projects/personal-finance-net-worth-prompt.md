@@ -1,4 +1,4 @@
-**Source:** Platzi, *Curso de Finanzas Personales con Inteligencia Artificial*, module 5 (net worth). This is my own English rewrite of the course prompt, saved as a working tool. It runs in the same chat or Google Sheets file as your projected income statement. Concept note: [[net-worth]].
+**Source:** Platzi, *Curso de Finanzas Personales con Inteligencia Artificial*, module 5 (net worth). This is my own English rewrite of the course prompt, saved as a working tool. It runs in the same chat or Google Sheets file as your projected income statement. Module note: [[platzi-m5-net-worth]]. Concept note: [[net-worth]].
 
 **Status:** tool, not a permanent note. Revise it after testing with real figures.
 
