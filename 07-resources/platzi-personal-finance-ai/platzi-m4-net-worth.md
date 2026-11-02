@@ -6,7 +6,7 @@ tags:
 type: chapter
 book: "[[platzi-personal-finance-ai]]"
 part: 0
-chapter: 5
+chapter: 4
 domain: personal-finance
 sources:
   - "[[platzi-personal-finance-ai]]"
@@ -16,7 +16,7 @@ date_read: "2026-11-02"
 
 ## Summary
 
-Module 5 turns the balance into net worth: total assets minus total liabilities, at one date. It then splits net worth into a total figure and a liquid figure. Liquid net worth removes assets you cannot turn into cash quickly, such as property and pension savings, and it can be negative even when total net worth is positive. The module then repeats the snapshot each month to see the trend.
+Module 4 turns the balance into net worth: total assets minus total liabilities, at one date. It then splits net worth into a total figure and a liquid figure. Liquid net worth removes assets you cannot turn into cash quickly, such as property and pension savings, and it can be negative even when total net worth is positive. The module then repeats the snapshot each month to see the trend.
 
 ## Key Ideas
 

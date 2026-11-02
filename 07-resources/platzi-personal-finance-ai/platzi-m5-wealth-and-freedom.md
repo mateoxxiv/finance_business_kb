@@ -6,7 +6,7 @@ tags:
 type: chapter
 book: "[[platzi-personal-finance-ai]]"
 part: 0
-chapter: 6
+chapter: 5
 domain: personal-finance
 sources:
   - "[[platzi-personal-finance-ai]]"
@@ -16,7 +16,7 @@ date_read: "2026-11-02"
 
 ## Summary
 
-Module 6 names the two goals that guide a personal plan: building wealth, which means assets growing faster than liabilities, and financial freedom, which means income that does not depend only on a salary. It explains that a purchase on installments is both an expense in the P&L and a liability on the balance, and it sorts debt into good debt (it buys an income-producing asset or raises earning capacity) and bad debt (it only adds an installment). It closes with the debt snowball and the choice of where to put a surplus.
+Module 5 names the two goals that guide a personal plan: building wealth, which means assets growing faster than liabilities, and financial freedom, which means income that does not depend only on a salary. It explains that a purchase on installments is both an expense in the P&L and a liability on the balance, and it sorts debt into good debt (it buys an income-producing asset or raises earning capacity) and bad debt (it only adds an installment). It closes with the debt snowball and the choice of where to put a surplus.
 
 ## Key Ideas
 

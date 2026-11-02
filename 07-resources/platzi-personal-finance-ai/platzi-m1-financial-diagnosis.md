@@ -45,11 +45,11 @@ If you listed every charge on last month's statements, which one would surprise 
 
 ## Tools
 
-- [[personal-finance-analyzer-prompt]] — the class 2 prompt for diagnosing one month of statements, saved in `06-projects/`
+- No tool in this module. The "prepared file" it mentions is the module 2 guide: [[personal-finance-analyzer-prompt]].
 
 ## Links
 
 - [[platzi-personal-finance-ai]] — the course this module belongs to
 - [[cash-flow-analysis]] — concept note for diagnosing cash flow (not written yet)
 - [[net-worth]] — concept note for net worth (not written yet)
-- [[platzi-m5-net-worth]] — the module that returns to net worth in depth
+- [[platzi-m4-net-worth]] — the module that returns to net worth in depth

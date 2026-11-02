@@ -22,36 +22,33 @@ Each module has its own chapter note in this folder. Tools (prompts) are saved i
 
 | Module | Topic | Chapter note | Tool | Vault notes |
 |---|---|---|---|---|
-| 1 (classes 1–4) | Cash flow analyzed with AI, budget, net worth introduction | [[platzi-m1-financial-diagnosis]] | [[personal-finance-analyzer-prompt]] | [[cash-flow-analysis]], [[budgeting]], [[net-worth]] |
-| 2 | One-month diagnosis with a Markdown guide, metrics, alerts, and ant expenses | [[platzi-m2-diagnosis-with-markdown]] | [[personal-finance-analyzer-prompt]] | [[expense-classification]], [[debt-payoff-strategies]], [[compound-interest]] |
+| 1 | Why money feels out of control; the diagnosis with AI; cash flow and net worth defined | [[platzi-m1-financial-diagnosis]] | — | [[cash-flow-analysis]], [[net-worth]] |
+| 2 | One-month diagnosis with a Markdown guide, metrics, alerts, and ant expenses | [[platzi-m2-diagnosis-with-markdown]] | [[personal-finance-analyzer-prompt]] | [[cash-flow-analysis]], [[expense-classification]] |
 | 3 | 12-month projected cash flow with an LLM | [[platzi-m3-cash-flow-projection]] | [[personal-finance-projection-prompt]] | [[projected-personal-cash-flow]] |
-| 4 | Not read yet | — | — | — |
-| 5 | Net worth and liquid net worth | [[platzi-m5-net-worth]] | [[personal-finance-net-worth-prompt]] | [[net-worth]] |
-| 6 | Wealth, passive income, good versus bad debt, and debt strategies | [[platzi-m6-wealth-and-freedom]] | — | [[good-debt-versus-bad-debt]] |
+| 4 | Net worth and liquid net worth | [[platzi-m4-net-worth]] | [[personal-finance-net-worth-prompt]] | [[net-worth]] |
+| 5 | Wealth, passive income, good versus bad debt, and debt strategies | [[platzi-m5-wealth-and-freedom]] | — | [[good-debt-versus-bad-debt]], [[passive-income]], [[debt-snowball]] |
 
-Modules 1 and 2 were captured earlier from the course map (classes 1–9) and not read in full. The module numbers above follow the course text pasted into this vault. If the course has more modules than the map shows, add rows for them here.
+All five modules have been read. The course page also lists class topics such as a debt simulator, compound interest, and building your own AI tool. Module 5 says some of these come "in the next classes," so add rows here if more modules appear.
 
 ---
 
 ## All Topics at a Glance
 
-**Module 1 — Cash flow and budget with AI**
-- [[platzi-m1-financial-diagnosis]] — why money feels out of control, the diagnosis with AI, cash flow and net worth definitions, and the reality check
-- [[personal-finance-analyzer-prompt]] — the class 2 prompt for diagnosing one month of statements
+**Module 1 — Why money feels out of control**
+- [[platzi-m1-financial-diagnosis]] — the diagnosis with AI, cash flow and net worth definitions, and the reality check
 
 **Module 2 — One-month diagnosis with a Markdown guide**
 - [[platzi-m2-diagnosis-with-markdown]] — the documents to upload, the metrics and alerts, ant expenses, and privacy
-
-**Module 2 classes 5–9 (expenses, debt, compound interest)** — not read in full
+- [[personal-finance-analyzer-prompt]] — the English rewrite of the Markdown guide prompt
 
 **Module 3 — Projection**
 - [[platzi-m3-cash-flow-projection]] — projecting 12 months of cash flow with an LLM, and its indicators
 
-**Module 5 — Net worth**
-- [[platzi-m5-net-worth]] — assets minus liabilities, and why liquid net worth can be negative
+**Module 4 — Net worth**
+- [[platzi-m4-net-worth]] — assets minus liabilities, and why liquid net worth can be negative
 
-**Module 6 — Wealth and freedom**
-- [[platzi-m6-wealth-and-freedom]] — growing assets versus reducing liabilities, passive income, and debt strategies
+**Module 5 — Wealth and freedom**
+- [[platzi-m5-wealth-and-freedom]] — growing assets versus reducing liabilities, passive income, and debt strategies
 
 ---
 
@@ -87,13 +84,13 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 
 - [[cash-flow-analysis]] — net income, savings rate, and expense detection, derived from a theory source
 - [[budgeting]] — planning with irregular costs
-- [[net-worth]] — assets and liabilities, with a worked example (module 5 is the course's source)
+- [[net-worth]] — assets and liabilities, with a worked example (module 4 is the course's source)
 - [[expense-classification]] — consumption versus asset-building spending
 - [[debt-payoff-strategies]] — comparing payoff orders with recomputed interest totals
 - [[compound-interest]] — the formula, derived, with recomputed examples (top priority)
-- [[good-debt-versus-bad-debt]] — the test for whether a loan builds wealth (module 6)
-- [[passive-income]] — income from assets that does not depend on time worked (module 6)
-- [[debt-snowball]] — paying extra principal to shorten a loan (module 6)
+- [[good-debt-versus-bad-debt]] — the test for whether a loan builds wealth (module 5)
+- [[passive-income]] — income from assets that does not depend on time worked (module 5)
+- [[debt-snowball]] — paying extra principal to shorten a loan (module 5)
 - [[privacy-of-financial-data-in-ai]] — what to remove or anonymize before using an AI service
 
 ---

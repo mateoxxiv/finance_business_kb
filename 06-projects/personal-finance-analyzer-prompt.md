@@ -1,4 +1,4 @@
-**Source:** Platzi, *Curso de Finanzas Personales con Inteligencia Artificial*, class 2 ("Cómo entender tus finanzas con AI en minutos"). This is my own English rewrite of the course prompt, saved as a working tool. Use it with ChatGPT, Claude, Gemini, or Grok.
+**Source:** Platzi, *Curso de Finanzas Personales con Inteligencia Artificial*, class 2 ("Cómo entender tus finanzas con AI en minutos"). This is my own English rewrite of the course prompt, saved as a working tool. Use it with ChatGPT, Claude, Gemini, or Grok. Module note: [[platzi-m2-diagnosis-with-markdown]].
 
 **Status:** tool, not a permanent note. Revise it after testing with a real month of documents.
 
