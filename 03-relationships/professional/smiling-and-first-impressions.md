@@ -17,7 +17,7 @@ sources:
   - "Coles, N. et al. (2022). A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration. Nature Human Behaviour (verify before citing)"
 ---
 
-> **TL;DR**: A genuine smile is a fast, cheap warmth signal that makes people more willing to engage, but it only works when it is sincere and fits the situation, and the evidence for it is weaker than Carnegie claims.
+> **TL;DR** — A genuine smile is a fast, cheap warmth signal that makes people more willing to engage, but it only works when it is sincere and fits the situation, and the evidence for it is weaker than Carnegie claims.
 
 ---
 
@@ -29,7 +29,7 @@ Two limits keep this honest. First, people are fairly good at noticing a smile t
 
 ## Mechanics
 
-| Element | What it is | Why it matters |
+| Element | Definition / formula | Why it matters |
 |---|---|---|
 | Warmth signal | People judge others on warmth (good intentions) and competence (ability), and warmth tends to be judged first (Fiske et al., 2007) | A smile is one of the quickest warmth cues |
 | Reciprocity of expression | People tend to mirror a smile they receive | It starts a positive loop, but mirroring isn't the same as liking |
@@ -49,16 +49,22 @@ Two limits keep this honest. First, people are fairly good at noticing a smile t
 
 ## In Practice
 
-**Professional**: In the first 30 seconds of a client meeting or interview, a genuine smile and eye contact set a warm tone. Then shift to a focused expression when you discuss risks or prices, so warmth doesn't undercut seriousness.
+**Professional** — In the first 30 seconds of a client meeting or interview, a genuine smile and eye contact set a warm tone. Then shift to a focused expression when you discuss risks or prices, so warmth doesn't undercut seriousness.
 
-**Corporate**: Phone and video sales teams can coach a warm voice, since listeners can hear a smile. A rule to "always smile" is different: forced smiling, known as surface acting, is linked to emotional exhaustion in service staff.
+**Corporate** — Phone and video sales teams can coach a warm voice, since listeners can hear a smile. A rule to "always smile" is different: forced smiling, known as surface acting, is linked to emotional exhaustion in service staff.
 
-**Personal**: A genuine smile works best when you actually feel glad to see someone. That's why it pairs with [[genuine-interest-in-others]]: the interest is the source and the smile is the signal.
+**Personal** — A genuine smile works best when you actually feel glad to see someone. That's why it pairs with [[genuine-interest-in-others]]: the interest is the source and the smile is the signal.
 
 ## Exercises
 
-**Basic**: In one week you smile at 30 colleagues and 18 smile back. The next week you stay neutral and 12 of 30 smile back. What are the two rates, and what does the difference show? Expected answer: 60% vs 40%, a 20-point gap. It shows that people mirror smiles, not that they like you more. Mirroring is a reflex, and liking would need a different measure, such as invitations or help offered.
+**Basic** — In one week you smile at 30 colleagues and 18 smile back. The next week you stay neutral and 12 of 30 smile back. What are the two rates, and what does the difference show? Expected answer: 60% vs 40%, a 20-point gap. It shows that people mirror smiles, not that they like you more. Mirroring is a reflex, and liking would need a different measure, such as invitations or help offered.
 
-**Intermediate**: Steinhardt reports that smiling transformed his life. Using [[survivorship-bias]], name two reasons his letter is weak evidence for the rule. Expected answer: (1) Carnegie printed letters from students who chose to report success, and those for whom it failed rarely wrote in. (2) Steinhardt also stopped criticizing and began taking others' views, so the effect can't be credited to the smile alone.
+**Intermediate** — Steinhardt reports that smiling transformed his life. Using [[survivorship-bias]], name two reasons his letter is weak evidence for the rule. Expected answer: (1) Carnegie printed letters from students who chose to report success, and those for whom it failed rarely wrote in. (2) Steinhardt also stopped criticizing and began taking others' views, so the effect can't be credited to the smile alone.
 
-**Advanced**: A retail chain requires every employee to smile at every customer, like the department store in the chapter. When does this break, and whose incentives clash? Expected answer: it breaks when the smile has to be faked. Tired staff do surface acting, customers notice the gap, and burnout and turnover rise. Management gains a measurable rule, the employee bears the emotional cost, and the customer gets a signal that loses value. A better design pays for conditions that make real warmth easier, such as staffing, breaks, and fewer abusive interactions, and does not police faces.
+**Advanced** — A retail chain requires every employee to smile at every customer, like the department store in the chapter. When does this break, and whose incentives clash? Expected answer: it breaks when the smile has to be faked. Tired staff do surface acting, customers notice the gap, and burnout and turnover rise. Management gains a measurable rule, the employee bears the emotional cost, and the customer gets a signal that loses value. A better design pays for conditions that make real warmth easier, such as staffing, breaks, and fewer abusive interactions, and does not police faces.
+
+## Daily Practice
+
+- **First 10 seconds** — Greet the first three people you meet with eye contact, a real smile, and their name. Track: greetings given and conversations that followed.
+- **Smiling voice** — Smile before you answer or start one call or video meeting, and open with a warm greeting. Track: calls opened this way.
+- **Warmth vs. seriousness check** — At the end of the day, recall one moment when you smiled and one when a focused face fit better. Track: moments where the expression fit the situation (yes/no).
