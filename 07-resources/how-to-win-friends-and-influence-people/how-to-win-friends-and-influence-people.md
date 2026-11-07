@@ -25,7 +25,8 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | 1 · 2 | Give honest and sincere appreciation | [[carnegie-p1-ch02-sincere-appreciation]] | [[making-people-feel-important]] |
 | 1 · 3 | Arouse an eager want (end of Part 1) | [[carnegie-p1-ch03-arouse-an-eager-want]] | [[talk-in-terms-of-the-other-persons-interests]] |
 | 2 · 1 | Become genuinely interested in other people | [[carnegie-p2-ch01-become-genuinely-interested]] | [[genuine-interest-in-others]] |
-| 2 · 2–6 | Remaining five ways to make people like you (not read yet) | — | — |
+| 2 · 2 | Smile | [[carnegie-p2-ch02-smile]] | [[smiling-and-first-impressions]] |
+| 2 · 3–6 | Remaining four ways to make people like you (not read yet) | — | — |
 | 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
@@ -45,6 +46,7 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 
 **Part 2 — Six ways to make people like you**
 - [[carnegie-p2-ch01-become-genuinely-interested]] — Rule 1: genuine interest in others, and why it builds more friends than self-promotion
+- [[carnegie-p2-ch02-smile]] — Rule 2: a genuine smile as a first-impression signal, and the mixed evidence for "act happy to feel happy"
 
 ---
 
@@ -77,7 +79,7 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 
 ## Permanent Notes Created
 
-No permanent notes have been written from this book yet.
+- [[smiling-and-first-impressions]] — from Part 2, ch. 2
 
 ## Gaps — Notes Still to Create
 
