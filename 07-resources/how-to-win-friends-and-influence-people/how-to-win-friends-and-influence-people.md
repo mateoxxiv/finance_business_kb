@@ -39,6 +39,9 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 **Introduction**
 - [[carnegie-00-how-to-use-this-book]] — the eight stated objectives and the nine-step study method
 
+**Synthesis**
+- [[carnegie-key-insights-and-daily-practice]] — key insights across Part 1 and Part 2 ch. 1-2, with a daily drill for each rule
+
 **Part 1 — Fundamental techniques for handling people**
 - [[carnegie-p1-ch01-dont-criticize]] — why criticism makes people defensive instead of changing them
 - [[carnegie-p1-ch02-sincere-appreciation]] — the need to feel important, and appreciation versus flattery
