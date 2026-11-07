@@ -91,6 +91,7 @@ See `templates/permanent-note.md`. Layers:
 - **Mechanics**: the framework, formula, or model, with a worked example using real-looking numbers. Show where the formula comes from or why the framework works.
 - **In Practice**: 2-3 bold-labeled applications across the domains (corporate, personal, professional, AI).
 - **Exercises**: basic / intermediate / advanced, scenario-based. Include expected answers so the user can check their work.
+- **Daily Practice**: at least 3 short drills (under 10 minutes each, each with something to count) that turn the concept into a habit. Chapter and module notes get the same section, after Question to Test.
 
 ## Numbers and Claims
 

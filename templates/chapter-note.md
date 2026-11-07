@@ -34,6 +34,12 @@ What is backed by data, what is anecdote, and what is overstated. Mark unsourced
 
 One Socratic question that applies the chapter to a real situation.
 
+## Daily Practice
+
+- **Drill name** — One action that applies the chapter's rule, under 10 minutes. Track: what to count.
+- **Drill name** — A second action, in a different setting. Track: what to count.
+- **Drill name** — A third action, ideally a short end-of-day reflection. Track: what to count.
+
 ## Quotes
 
 > "..." (under 15 words)

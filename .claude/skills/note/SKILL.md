@@ -14,7 +14,8 @@ Follow CLAUDE.md for language, note rules, and template.
 3. **Write the note** using `templates/permanent-note.md`:
    - No H1 title. The filename is the title.
    - Frontmatter holds tags, related, domain, and sources. Nothing inline.
-   - TL;DR, Intuition (no formulas yet), Mechanics (with one worked example and stated assumptions), In Practice (2-3 bold-labeled applications), Exercises (basic, intermediate, advanced, with expected answers).
+   - TL;DR, Intuition (no formulas yet), Mechanics (with one worked example and stated assumptions), In Practice (2-3 bold-labeled applications), Exercises (basic, intermediate, advanced, with expected answers), Daily Practice (see below).
+   - **Daily Practice**: at least 3 drills, each on one line as `- **Name** — action. Track: what to count.` Each drill fits in a normal day (under 10 minutes), uses a different setting where possible (work, personal, money, AI), and has a countable result. At least one is a short reflection or review. Drills never ask the user to record private details about real people in the vault.
    - Recompute every number in the worked example before writing it down.
    - Place it in the right folder: `01-finance/personal-finance`, `01-finance/corporate-finance`, `02-business`, `03-relationships/professional` or `personal`, `04-ai-applied`, or `08-mental-models`.
    - Tag `status/seed`.

@@ -53,6 +53,9 @@ PERMANENT_SECTIONS = ["Intuition", "Mechanics", "In Practice", "Exercises"]
 DECISION_SECTIONS = ["Question", "Options", "Criteria", "Assumptions", "Decision", "What Would Change My Mind"]
 IN_PRACTICE_LABELS = {"Corporate", "Personal", "Professional", "AI"}
 EXERCISE_LABELS = ["Basic", "Intermediate", "Advanced"]
+DAILY_SECTION = "Daily Practice"
+MIN_DAILY_DRILLS = 3
+DAILY_DRILL = re.compile(r"^- \*\*[^*]+\*\* — .+Track: .+")
 TLDR_PREFIX = "> **TL;DR** — "
 TABLE_HEADER = "| Element | Definition / formula | Why it matters |"
 DECISION_TABLE_HEADER = "| Option | Upside | Downside | Cost / numbers |"
@@ -270,10 +273,12 @@ def check_permanent(note: Note, rep: Report) -> None:
             rep.add(note, "FAIL", n, "tldr", "TL;DR must be exactly one sentence")
 
     titles = [s[0] for s in note.secs]
-    if titles != PERMANENT_SECTIONS:
+    expected = PERMANENT_SECTIONS + [DAILY_SECTION]
+    if titles != expected and titles != PERMANENT_SECTIONS:
         line = note.secs[0][1] if note.secs else 1
         rep.add(note, "FAIL", line, "sections",
-                f"sections must be {PERMANENT_SECTIONS} in order; found {titles}")
+                f"sections must be {expected} in order; found {titles}")
+    check_daily_practice(note, rep)
 
     mech = section(note, "Mechanics")
     if mech:
@@ -311,6 +316,20 @@ def check_permanent(note: Note, rep: Report) -> None:
             rep.add(note, "WARN", start, "code", "code block in a note; notes are code-free unless requested")
 
     check_length(note, rep)
+
+
+def check_daily_practice(note: Note, rep: Report) -> None:
+    """Permanent and chapter notes: at least MIN_DAILY_DRILLS drills, each '- **Name** — action. Track: count'."""
+    daily = section(note, DAILY_SECTION)
+    if not daily:
+        rep.add(note, "WARN", 1, "daily-practice",
+                f"no '{DAILY_SECTION}' section; add at least {MIN_DAILY_DRILLS} daily drills")
+        return
+    drills = [n for n, t in daily[2] if DAILY_DRILL.match(t)]
+    if len(drills) < MIN_DAILY_DRILLS:
+        rep.add(note, "FAIL", daily[1], "daily-practice",
+                f"{DAILY_SECTION} needs at least {MIN_DAILY_DRILLS} drills formatted "
+                f"'- **Name** — action. Track: count'; found {len(drills)}")
 
 
 def check_length(note: Note, rep: Report) -> None:
@@ -455,9 +474,11 @@ def check_chapter(note: Note, rep: Report, today: date, literature_by_stem: dict
     check_date_read(note, rep, today)
 
     actual = [s[0] for s in note.secs if s[0] != "Quotes"]
-    if actual != CHAPTER_SECTIONS:
+    with_daily = CHAPTER_SECTIONS[:-1] + [DAILY_SECTION, CHAPTER_SECTIONS[-1]]
+    if actual != with_daily and actual != CHAPTER_SECTIONS:
         line = note.secs[0][1] if note.secs else 1
-        rep.add(note, "FAIL", line, "sections", f"sections must be {CHAPTER_SECTIONS} in order; found {actual}")
+        rep.add(note, "FAIL", line, "sections", f"sections must be {with_daily} in order; found {actual}")
+    check_daily_practice(note, rep)
 
     summ = section(note, "Summary")
     if summ:

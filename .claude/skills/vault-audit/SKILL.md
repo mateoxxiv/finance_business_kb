@@ -42,6 +42,7 @@ Links are resolved against the whole vault, so a note in scope can link to anyth
 - Mechanics contains the table header and a "Worked example".
 - In Practice has 2 to 4 bold-labeled paragraphs (a line starting with `**Label**`).
 - Exercises has Basic, Intermediate, Advanced, once each, in order, and each one has an "Expected answer:".
+- Daily Practice comes last and has at least 3 drills formatted `- **Name** — action. Track: count`. A missing section is a WARN (older notes); fewer than 3 drills is a FAIL. Chapter notes follow the same rule, with Daily Practice placed before Links.
 - Notes are code-free by default: any code block is a WARN. A Python snippet over 20 lines is a FAIL. The note is at most 70 lines (warning at 60).
 - Filename is lowercase kebab-case.
 - No template leftovers, no `Forward link`, every `[[link]]` resolves.
