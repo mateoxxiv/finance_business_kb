@@ -46,6 +46,12 @@ Carnegie argues that your facial expression shapes a first impression more than 
 
 Think of the last person who made a strong first impression on you, for good or bad. Was it their expression, their words, or what they did in the first minute? Could you tell whether their warmth was real?
 
+## Daily Practice
+
+- **First 10 seconds** — Greet the first three people you meet with eye contact, a real smile, and their name. Track: greetings given and conversations that followed.
+- **Smiling voice** — Smile before you answer or start one call or video meeting, and open with a warm greeting. Track: calls opened this way.
+- **Warmth vs. seriousness check** — At the end of the day, recall one moment when you smiled and one when a focused face fit better. Track: moments where the expression fit the situation (yes/no).
+
 ## Quotes
 
 > "Action seems to follow feeling, but really action and feeling go together" (William James, quoted by Carnegie)

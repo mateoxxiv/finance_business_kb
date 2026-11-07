@@ -38,6 +38,12 @@ Most cases are anecdotes, and some are unverified. The Lincoln letter is documen
 
 When did a correction you gave actually change someone's behavior, and what did you do differently from the times it failed?
 
+## Daily Practice
+
+- **24-hour drawer** — When irritated, write the critical message, don't send it, and reread it the next day before deciding. Track: drafts held back and drafts later sent.
+- **Cause before correction** — When something goes wrong at work, replace one "why did you…" with a question about the cause, such as "what made this hard?". Track: cause questions asked vs. blame statements made.
+- **Complaint count** — At the end of the day, count the complaints you voiced, and for one of them write the request you could have made instead. Track: complaints per day (aim for a falling trend).
+
 ## Links
 
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to

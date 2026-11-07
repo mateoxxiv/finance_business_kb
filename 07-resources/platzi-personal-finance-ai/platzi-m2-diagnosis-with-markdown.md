@@ -43,6 +43,12 @@ Module 2 shows how to run a personal financial diagnosis with an AI chatbot usin
 
 Choose one small recurring charge you have. Multiply it by 12. Would you still call it small, and what would you give up to keep it?
 
+## Daily Practice
+
+- **Recurring charge × 12** — Pick one recurring charge and multiply it by 12. Track: annual cost found, and whether you kept, cut, or renegotiated it.
+- **Improve the prompt file** — Add or refine one instruction in your diagnosis Markdown file, such as a category, a metric, or an alert rule. Track: instructions added.
+- **Check the AI** — Pick one figure the chatbot reported and verify it against the statement. Track: figures checked and errors found.
+
 ## Tools
 
 - [[personal-finance-analyzer-prompt]] — the English rewrite of the Markdown-guided analysis prompt, saved in `06-projects/`

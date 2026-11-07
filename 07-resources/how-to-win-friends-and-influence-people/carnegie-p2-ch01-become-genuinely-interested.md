@@ -43,6 +43,12 @@ The opening chapter of Part 2 argues that you make more friends in two months by
 
 In your last conversation with someone, how many questions did you ask about their situation before you described your own? What would change if you aimed for a ratio you could count?
 
+## Daily Practice
+
+- **Two questions first** — In one conversation, ask two questions about the other person before you talk about yourself. Track: questions asked before your first "I".
+- **Greet the overlooked** — Greet one person who is often overlooked (security, cleaning, junior staff) by name, and learn one name you didn't know. Track: new names learned.
+- **Remember one detail** — At the end of the day, recall one thing someone told you about their life and follow up on it next time (keep the detail in your head, not in the vault). Track: follow-ups made.
+
 ## Quotes
 
 > "is the one who has the greatest difficulties in life" (Adler, as quoted by Carnegie, Part 2 ch. 1, p. 54 of the Spanish edition)

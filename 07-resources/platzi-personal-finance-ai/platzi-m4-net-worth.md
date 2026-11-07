@@ -51,6 +51,12 @@ The total is positive and the liquid figure is strongly negative. Both are corre
 
 If you had to pay your liabilities next month using only cash and investments you can sell quickly, would you be able to? What does your answer say about the difference between total and liquid net worth?
 
+## Daily Practice
+
+- **Liquid test** — Estimate how much you could raise within a week without selling property or touching pension savings, and compare it with what you owe soon. Track: whether liquid net worth is positive (yes/no).
+- **Asset or expense** — Before one purchase above a set amount, label it asset, liability, or expense. Track: purchases labelled.
+- **Net worth moves** — At the end of the day, list the actions that changed your net worth, such as a debt payment, a purchase on credit, or a deposit. Track: actions that raised vs. lowered it.
+
 ## Tools
 
 - [[personal-finance-net-worth-prompt]] — the English rewrite of the module prompt, saved in `06-projects/`

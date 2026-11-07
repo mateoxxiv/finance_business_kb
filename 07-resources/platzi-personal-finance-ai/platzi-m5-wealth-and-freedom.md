@@ -45,6 +45,12 @@ Module 5 names the two goals that guide a personal plan: building wealth, which 
 
 Take a loan you have or are considering. Does the money it buys produce income, raise your earning capacity, or only add a payment? What would have to be true for the answer to flip?
 
+## Daily Practice
+
+- **Good or bad debt** — Before any purchase on installments, write what it buys and whether it produces income or earning capacity. Track: installment purchases approved vs. avoided.
+- **Snowball step** — Look up your smallest debt balance and note what extra amount you could put toward it this month. Track: extra amount assigned.
+- **Beyond the salary** — Spend 10 minutes on one skill or project that could earn income outside your salary, then write one line on what you did. Track: minutes per week.
+
 ## Tools
 
 - No tool in the course for this module. Related concept notes: [[good-debt-versus-bad-debt]], [[passive-income]], [[debt-snowball]].

@@ -25,15 +25,13 @@ It matters because most budget shortfalls are predictable. A yearly insurance pr
 
 ## Mechanics
 
-The model is a cash table with one column per month and rows for each income and expense category, followed by a few health indicators.
-
 | Element | Definition / formula | Why it matters |
 |---------|----------------------|----------------|
 | Net cash flow (month t) | Income(t) − Expenses(t) | Shows whether the month adds or drains cash |
 | Ending balance (month t) | Ending balance(t−1) + Net cash flow(t) | Shows whether you run out of money |
 | Savings rate | (Income − Expenses) ÷ Income, summed over the year | The first health signal; it shows how much income stays with you |
-| Debt service ratio | Monthly loan installments ÷ Income | Shows how much of your income is already committed to debt |
-| Housing ratio | Housing cost ÷ Income | Shows how heavy the largest fixed cost is |
+| Debt service ratio | Monthly loan installments ÷ Income | Shows how much of your income is already committed to debt. A lending rule of thumb keeps total debt payments under about 36% (unverified) |
+| Housing ratio | Housing cost ÷ Income | Shows how heavy the largest fixed cost is. A common rule of thumb is near 30% (unverified, not a measured health threshold) |
 
 Irregular costs (an annual premium, a holiday bonus of spending, a yearly tax) are recorded in the month they are paid, which is cash basis. This is different from an income statement, which spreads costs across the period in which they are earned. The cash view is the right one for survival, because a bill can't be paid with the cost you accrued.
 
@@ -47,8 +45,6 @@ Irregular costs (an annual premium, a holiday bonus of spending, a yearly tax) a
 > - Housing ratio: 1,000,000 ÷ 3,000,000 = 33.3%. Debt service ratio: 450,000 ÷ 3,000,000 = 15.0%.
 >
 > Result: the balance never goes negative here, but it falls to 90,000 in December. The year ends with 160,000 less than it started (500,000 becomes 340,000), so the plan is still losing money even though no single month looks alarming.
-
-**Benchmarks (unverified):** commonly cited rules of thumb put housing near 30% of income and total debt payments under about 36%. These are rules of thumb from lending practice, not measured health thresholds. Check them against a primary source before relying on them.
 
 ## In Practice
 
@@ -65,3 +61,9 @@ Irregular costs (an annual premium, a holiday bonus of spending, a yearly tax) a
 **Intermediate** — Instead of paying the premium and holiday spending in one month, set aside 1/12 of each every month. What is the monthly surplus, and what is the ending balance in May? Expected answer: the monthly surplus becomes −13,333.33 (50,000 − 30,000 − 33,333.33), and the ending balance in May is still 340,000. Smoothing changes the timing of the balance but not the year's total.
 
 **Advanced** — Income falls 10% to 2,700,000 for June, July, and August, and expenses stay the same. When does the balance go negative? Expected answer: the balance ends June at 250,000, July at 0, and August at −250,000, so it goes negative in August. The model breaks when income is treated as stable. A projection should include a downside scenario.
+
+## Daily Practice
+
+- **End-of-day balance check** — Compare today's account balance with the projected balance for this point in the month. Track: gap between projected and actual.
+- **Next irregular bill** — Name the next irregular payment in the coming 90 days and the month it falls in. Track: irregular bills found that were missing from the projection.
+- **AI cross-check** — Ask a chatbot to project next month's cash from a fictional table, then recompute one total by hand. Track: totals checked and errors found.

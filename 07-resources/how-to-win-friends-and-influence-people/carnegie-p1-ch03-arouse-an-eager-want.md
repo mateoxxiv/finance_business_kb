@@ -42,6 +42,12 @@ The core idea fits later research. Benefit-first framing is standard in business
 
 Pick a request you need to make this week. Write it once from your side, then once from the other person's side. What changed, and does the second version still serve both of you?
 
+## Daily Practice
+
+- **Rewrite before you send** — For one email or request, rewrite the first sentence so it states the reader's benefit. Track: messages rewritten and replies received.
+- **Their top want** — Before one meeting or call, write in one line what the other side most wants from it. Track: meetings prepared this way.
+- **Let them build it** — Once a day, ask for input ("how would you approach this?") instead of presenting a finished answer. Track: ideas the other person shaped that were adopted.
+
 ## Links
 
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to

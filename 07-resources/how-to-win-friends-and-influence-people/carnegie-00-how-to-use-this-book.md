@@ -53,6 +53,12 @@ Most objectives are personal gains. Objective 4 is the most contestable, since i
 
 Which of the nine study steps will you actually do for this book, and how will you know after a month whether they worked?
 
+## Daily Practice
+
+- **Ask how** — After reading a section, write one line on when and where you will use it this week. Track: ideas with a planned use.
+- **Slip tally** — Each time you catch yourself breaking the rule you are practicing, add a tally mark (or pay a small agreed penalty, as the book suggests). Track: slips per day.
+- **End-of-day check** — Before bed, answer three questions: what worked, what slipped, what will I change tomorrow. Track: days logged per week.
+
 ## Links
 
 - [[how-to-win-friends-and-influence-people]] — the book this introduction belongs to

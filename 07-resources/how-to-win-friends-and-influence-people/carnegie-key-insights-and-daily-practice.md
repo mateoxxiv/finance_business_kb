@@ -81,15 +81,37 @@ Every rule so far rests on one claim: **people act to protect and enlarge their 
 
 ## Daily Practice
 
-Do one rule as the **focus of the week** (five weeks, one rule each), and keep the earlier rules as background habits. Each drill takes under 10 minutes.
+Do one rule as the **focus of the week** (five weeks, one rule each), and keep the earlier rules as background habits. Each rule has three drills, and each takes under 10 minutes. The same drills appear in each chapter note.
 
-| Rule | Daily drill | How to count it |
-|---|---|---|
-| P1R1 Don't criticize | **The 24-hour drawer:** when irritated, write the critical message, don't send it, reread it the next day. When a correction is needed, replace one "why did you…" with one question about the cause ("what made this hard?") | Unsent drafts per day; ratio of questions to commands |
-| P1R2 Appreciation | **One specific thank-you a day:** "You did X, and it led to Y." Once a week, find the 60% that went right in something that failed | Praise given; was it specific (yes/no) |
-| P1R3 Eager want | **Rewrite before you send:** for one message or request, rewrite the first sentence so it states the other person's benefit. Before one meeting, write their top want in one line | Messages rewritten; replies received |
-| P2R1 Interest | **Two questions first:** ask two questions about the other person before talking about yourself. Greet one "invisible" person by name (security, cleaning, junior staff) | Questions asked before your first "I" |
-| P2R2 Smile | **First 10 seconds:** smile and say a warm greeting to the first three people you meet. Answer the phone smiling | Greetings; how many conversations started |
+**P1R1 · Don't criticize, condemn, or complain**
+
+- **24-hour drawer** — When irritated, write the critical message, don't send it, and reread it the next day before deciding. Track: drafts held back and drafts later sent.
+- **Cause before correction** — When something goes wrong at work, replace one "why did you…" with a question about the cause, such as "what made this hard?". Track: cause questions asked vs. blame statements made.
+- **Complaint count** — At the end of the day, count the complaints you voiced, and for one of them write the request you could have made instead. Track: complaints per day (aim for a falling trend).
+
+**P1R2 · Give honest and sincere appreciation**
+
+- **One specific thank-you** — Thank one person using the form "You did X, and it led to Y." Track: thank-yous given and whether each named a specific act (yes/no).
+- **Find what went right** — When reviewing a task that failed, yours or a team's, name one part that worked before naming what to fix. Track: reviews that opened with a real positive.
+- **Flattery filter** — Before you send praise, check that it is true, specific, and asks for nothing in return. Rewrite or drop any that fails. Track: praise messages rewritten or dropped.
+
+**P1R3 · Arouse an eager want**
+
+- **Rewrite before you send** — For one email or request, rewrite the first sentence so it states the reader's benefit. Track: messages rewritten and replies received.
+- **Their top want** — Before one meeting or call, write in one line what the other side most wants from it. Track: meetings prepared this way.
+- **Let them build it** — Once a day, ask for input ("how would you approach this?") instead of presenting a finished answer. Track: ideas the other person shaped that were adopted.
+
+**P2R1 · Become genuinely interested in other people**
+
+- **Two questions first** — In one conversation, ask two questions about the other person before you talk about yourself. Track: questions asked before your first "I".
+- **Greet the overlooked** — Greet one person who is often overlooked (security, cleaning, junior staff) by name, and learn one name you didn't know. Track: new names learned.
+- **Remember one detail** — At the end of the day, recall one thing someone told you about their life and follow up on it next time (keep the detail in your head, not in the vault). Track: follow-ups made.
+
+**P2R2 · Smile**
+
+- **First 10 seconds** — Greet the first three people you meet with eye contact, a real smile, and their name. Track: greetings given and conversations that followed.
+- **Smiling voice** — Smile before you answer or start one call or video meeting, and open with a warm greeting. Track: calls opened this way.
+- **Warmth vs. seriousness check** — At the end of the day, recall one moment when you smiled and one when a focused face fit better. Track: moments where the expression fit the situation (yes/no).
 
 **Weekly review (Sunday, 15 min)**, from the book's study method:
 1. Which rule did I break most this week, and in what situation?

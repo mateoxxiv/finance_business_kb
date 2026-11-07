@@ -41,6 +41,12 @@ Module 3 extends the diagnosis into the next 12 months. It builds a projected in
 
 If your projection shows a deficit in month 7, what would you change first: spending, income, or the timing of the payments? What would you need to know before choosing?
 
+## Daily Practice
+
+- **Calendar the irregulars** — Add one known irregular payment (insurance, tax, tuition, holidays) to your 12-month projection. Track: irregular items on the calendar.
+- **Plan vs. actual** — Compare today's real spending with the projected budget for this point in the month. Track: days over and under plan.
+- **What-if** — Change one assumption in the projection (income −10%, or one expense +20%) and note the lowest balance and its month. Track: scenarios run and lowest month found.
+
 ## Tools
 
 - [[personal-finance-projection-prompt]] — the English rewrite of the module prompt, saved in `06-projects/`

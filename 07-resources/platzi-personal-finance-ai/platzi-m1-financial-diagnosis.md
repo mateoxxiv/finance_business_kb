@@ -43,6 +43,12 @@ Module 1 opens the course with the problem: people feel out of control with mone
 
 If you listed every charge on last month's statements, which one would surprise you most, and what would you have guessed if asked before looking?
 
+## Daily Practice
+
+- **Classify one statement** — Open one account or card statement and mark each charge as fixed, variable, or one-off. Track: charges classified.
+- **Guess, then check** — Before checking your balance, write down what you think you spent yesterday, then compare with the account. Track: gap between guess and actual.
+- **Log today's spending** — Before bed, record every expense of the day in a private app or sheet, outside the vault. Track: days with a complete record.
+
 ## Tools
 
 - No tool in this module. The "prepared file" it mentions is the module 2 guide: [[personal-finance-analyzer-prompt]].

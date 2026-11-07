@@ -37,6 +37,12 @@ The list of human wants is Carnegie's own, with no source. He attributes the "de
 
 When someone praised you, did it feel sincere, and what made it so? How would you tell whether your own praise is flattery?
 
+## Daily Practice
+
+- **One specific thank-you** — Thank one person using the form "You did X, and it led to Y." Track: thank-yous given and whether each named a specific act (yes/no).
+- **Find what went right** — When reviewing a task that failed, yours or a team's, name one part that worked before naming what to fix. Track: reviews that opened with a real positive.
+- **Flattery filter** — Before you send praise, check that it is true, specific, and asks for nothing in return. Rewrite or drop any that fails. Track: praise messages rewritten or dropped.
+
 ## Links
 
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to
