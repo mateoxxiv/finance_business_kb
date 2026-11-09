@@ -85,6 +85,7 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 ## Permanent Notes Created
 
 - [[smiling-and-first-impressions]] — from Part 2, ch. 2
+- [[remembering-and-using-names]] — from Part 2, ch. 3
 
 ## Gaps — Notes Still to Create
 
@@ -94,6 +95,5 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 - [[avoid-arguments-in-persuasion]] — why arguments harden positions, grounded in evidence from persuasion research
 - [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
 - [[genuine-interest-in-others]] — Rule 1 in its own words, with a test for sincere versus performed interest
-- [[remembering-and-using-names]] — Rule 3 in its own words, with the encoding method and when name use feels manipulative
 - [[reciprocity]] — the mechanism behind "give first," from a rigorous source such as Cialdini
 - [[social-proof]] — how people use others' behavior as evidence, from the same source
