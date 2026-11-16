@@ -27,7 +27,8 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | 2 · 1 | Become genuinely interested in other people | [[carnegie-p2-ch01-become-genuinely-interested]] | [[genuine-interest-in-others]] |
 | 2 · 2 | Smile | [[carnegie-p2-ch02-smile]] | [[smiling-and-first-impressions]] |
 | 2 · 3 | Remember people's names | [[carnegie-p2-ch03-remember-names]] | [[remembering-and-using-names]] |
-| 2 · 4–6 | Remaining three ways to make people like you (not read yet) | — | — |
+| 2 · 4 | Be a good listener | [[carnegie-p2-ch04-be-a-good-listener]] | [[being-a-good-listener]] |
+| 2 · 5–6 | Remaining two ways to make people like you (not read yet) | — | — |
 | 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
@@ -52,6 +53,7 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 - [[carnegie-p2-ch01-become-genuinely-interested]] — Rule 1: genuine interest in others, and why it builds more friends than self-promotion
 - [[carnegie-p2-ch02-smile]] — Rule 2: a genuine smile as a first-impression signal, and the mixed evidence for "act happy to feel happy"
 - [[carnegie-p2-ch03-remember-names]] — Rule 3: a person's name as the cheapest signal of recognition, and a method to remember it
+- [[carnegie-p2-ch04-be-a-good-listener]] — Rule 4: listening and questions make you seem a good conversationalist, and calm angry customers
 
 ---
 
@@ -86,6 +88,7 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 
 - [[smiling-and-first-impressions]] — from Part 2, ch. 2
 - [[remembering-and-using-names]] — from Part 2, ch. 3
+- [[being-a-good-listener]] — from Part 2, ch. 4
 
 ## Gaps — Notes Still to Create
 
