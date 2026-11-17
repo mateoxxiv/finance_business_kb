@@ -28,7 +28,8 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | 2 · 2 | Smile | [[carnegie-p2-ch02-smile]] | [[smiling-and-first-impressions]] |
 | 2 · 3 | Remember people's names | [[carnegie-p2-ch03-remember-names]] | [[remembering-and-using-names]] |
 | 2 · 4 | Be a good listener | [[carnegie-p2-ch04-be-a-good-listener]] | [[being-a-good-listener]] |
-| 2 · 5–6 | Remaining two ways to make people like you (not read yet) | — | — |
+| 2 · 5 | Talk in terms of the other person's interests | [[carnegie-p2-ch05-talk-about-their-interests]] | [[talk-in-terms-of-the-other-persons-interests]] |
+| 2 · 6 | Make the other person feel important (end of Part 2) | [[carnegie-p2-ch06-make-people-feel-important]] | [[making-people-feel-important]] |
 | 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
@@ -54,6 +55,8 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 - [[carnegie-p2-ch02-smile]] — Rule 2: a genuine smile as a first-impression signal, and the mixed evidence for "act happy to feel happy"
 - [[carnegie-p2-ch03-remember-names]] — Rule 3: a person's name as the cheapest signal of recognition, and a method to remember it
 - [[carnegie-p2-ch04-be-a-good-listener]] — Rule 4: listening and questions make you seem a good conversationalist, and calm angry customers
+- [[carnegie-p2-ch05-talk-about-their-interests]] — Rule 5: research what the other person cares about and open with it
+- [[carnegie-p2-ch06-make-people-feel-important]] — Rule 6: sincere, specific recognition; Part 2 recap of its six rules
 
 ---
 
@@ -89,12 +92,12 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 - [[smiling-and-first-impressions]] — from Part 2, ch. 2
 - [[remembering-and-using-names]] — from Part 2, ch. 3
 - [[being-a-good-listener]] — from Part 2, ch. 4
+- [[talk-in-terms-of-the-other-persons-interests]] — from Part 2, ch. 5 (and Part 1, ch. 3)
+- [[making-people-feel-important]] — from Part 2, ch. 6 (and Part 1, ch. 2)
 
 ## Gaps — Notes Still to Create
 
 - [[criticism-and-feedback]] — when corrective feedback is necessary, and how to deliver it well
-- [[making-people-feel-important]] — sincere recognition versus flattery, with criteria to tell them apart
-- [[talk-in-terms-of-the-other-persons-interests]] — the principle in its own words, with a worked example from a negotiation
 - [[avoid-arguments-in-persuasion]] — why arguments harden positions, grounded in evidence from persuasion research
 - [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
 - [[genuine-interest-in-others]] — Rule 1 in its own words, with a test for sincere versus performed interest
