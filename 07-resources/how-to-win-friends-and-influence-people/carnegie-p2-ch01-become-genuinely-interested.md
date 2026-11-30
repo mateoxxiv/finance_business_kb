@@ -59,4 +59,4 @@ In your last conversation with someone, how many questions did you ask about the
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to
 - [[carnegie-p1-ch03-arouse-an-eager-want]] — previous part's last chapter, the idea of wanting what the other person wants
 - [[carnegie-p2-ch02-smile]] — next chapter, the smile as the signal of that interest
-- [[genuine-interest-in-others]] — concept to extract from this chapter (not written yet)
+- [[genuine-interest-in-others]] — permanent note extracted from this chapter

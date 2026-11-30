@@ -30,7 +30,9 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | 2 · 4 | Be a good listener | [[carnegie-p2-ch04-be-a-good-listener]] | [[being-a-good-listener]] |
 | 2 · 5 | Talk in terms of the other person's interests | [[carnegie-p2-ch05-talk-about-their-interests]] | [[talk-in-terms-of-the-other-persons-interests]] |
 | 2 · 6 | Make the other person feel important (end of Part 2) | [[carnegie-p2-ch06-make-people-feel-important]] | [[making-people-feel-important]] |
-| 3 | Ways to win people to your way of thinking (not read yet) | — | [[avoid-arguments-in-persuasion]] |
+| 3 · 1 | Avoid arguments | [[carnegie-p3-ch01-avoid-arguments]] | [[avoid-arguments-in-persuasion]] |
+| 3 · 2 | Show respect for others' opinions; never say "you're wrong" | [[carnegie-p3-ch02-never-say-youre-wrong]] | [[disagreeing-without-saying-youre-wrong]] |
+| 3 | Ways to win people to your way of thinking (rest not read yet) | — | — |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
 Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts come from memory of the book's structure. Verify them against your copy as we read.
@@ -57,6 +59,10 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 - [[carnegie-p2-ch04-be-a-good-listener]] — Rule 4: listening and questions make you seem a good conversationalist, and calm angry customers
 - [[carnegie-p2-ch05-talk-about-their-interests]] — Rule 5: research what the other person cares about and open with it
 - [[carnegie-p2-ch06-make-people-feel-important]] — Rule 6: sincere, specific recognition; Part 2 recap of its six rules
+
+**Part 3 — Ways to win people to your way of thinking**
+- [[carnegie-p3-ch01-avoid-arguments]] — Rule 1: you can't win an argument; turn disagreement into problem-solving
+- [[carnegie-p3-ch02-never-say-youre-wrong]] — Rule 2: tentative framing and questions let people correct themselves
 
 ---
 
@@ -94,12 +100,14 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 - [[being-a-good-listener]] — from Part 2, ch. 4
 - [[talk-in-terms-of-the-other-persons-interests]] — from Part 2, ch. 5 (and Part 1, ch. 3)
 - [[making-people-feel-important]] — from Part 2, ch. 6 (and Part 1, ch. 2)
+- [[genuine-interest-in-others]] — from Part 2, ch. 1
+- [[avoid-arguments-in-persuasion]] — from Part 3, ch. 1
+- [[disagreeing-without-saying-youre-wrong]] — from Part 3, ch. 2
 
 ## Gaps — Notes Still to Create
 
 - [[criticism-and-feedback]] — when corrective feedback is necessary, and how to deliver it well
-- [[avoid-arguments-in-persuasion]] — why arguments harden positions, grounded in evidence from persuasion research
 - [[changing-behavior-without-resentment]] — correcting others while preserving their dignity
-- [[genuine-interest-in-others]] — Rule 1 in its own words, with a test for sincere versus performed interest
+- [[motivated-reasoning]] — why people defend views tied to identity, from a rigorous source such as Kunda (1990)
 - [[reciprocity]] — the mechanism behind "give first," from a rigorous source such as Cialdini
 - [[social-proof]] — how people use others' behavior as evidence, from the same source
