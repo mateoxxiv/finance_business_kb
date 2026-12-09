@@ -60,4 +60,5 @@ In your last disagreement, did you open with your conclusion or with a question?
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to
 - [[carnegie-p3-ch01-avoid-arguments]] — previous chapter; this one shows how to disagree without starting an argument
 - [[disagreeing-without-saying-youre-wrong]] — permanent note extracted from this chapter
+- [[carnegie-p3-ch03-admit-mistakes]] — next chapter: when *you* are the one who is wrong
 - [[motivated-reasoning]] — Robinson's paragraph is an early description of it
