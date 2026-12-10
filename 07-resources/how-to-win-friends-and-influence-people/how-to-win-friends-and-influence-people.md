@@ -33,6 +33,7 @@ A 1936 self-help book, based on Carnegie's adult-education courses, on how to bu
 | 3 · 1 | Avoid arguments | [[carnegie-p3-ch01-avoid-arguments]] | [[avoid-arguments-in-persuasion]] |
 | 3 · 2 | Show respect for others' opinions; never say "you're wrong" | [[carnegie-p3-ch02-never-say-youre-wrong]] | [[disagreeing-without-saying-youre-wrong]] |
 | 3 · 3 | If you're wrong, admit it quickly and emphatically | [[carnegie-p3-ch03-admit-mistakes]] | [[admitting-mistakes-quickly]] |
+| 3 · 4 | Begin in a friendly way | [[carnegie-p3-ch04-begin-in-a-friendly-way]] | [[begin-in-a-friendly-way]] |
 | 3 | Ways to win people to your way of thinking (rest not read yet) | — | — |
 | 4 | Suggestions for being a leader (not read yet) | — | [[changing-behavior-without-resentment]] |
 
@@ -65,6 +66,7 @@ Part 1 has three rules, confirmed by the book's own recap. Rows for unread parts
 - [[carnegie-p3-ch01-avoid-arguments]] — Rule 1: you can't win an argument; turn disagreement into problem-solving
 - [[carnegie-p3-ch02-never-say-youre-wrong]] — Rule 2: tentative framing and questions let people correct themselves
 - [[carnegie-p3-ch03-admit-mistakes]] — Rule 3: admit your own mistake first and fully, so the other person turns generous
+- [[carnegie-p3-ch04-begin-in-a-friendly-way]] — Rule 4: open with warmth and common ground; a drop of honey beats a gallon of gall
 
 ---
 
@@ -106,6 +108,7 @@ None recorded here. Quotes go in the chapter notes, each under 15 words.
 - [[avoid-arguments-in-persuasion]] — from Part 3, ch. 1
 - [[disagreeing-without-saying-youre-wrong]] — from Part 3, ch. 2
 - [[admitting-mistakes-quickly]] — from Part 3, ch. 3
+- [[begin-in-a-friendly-way]] — from Part 3, ch. 4
 
 ## Gaps — Notes Still to Create
 

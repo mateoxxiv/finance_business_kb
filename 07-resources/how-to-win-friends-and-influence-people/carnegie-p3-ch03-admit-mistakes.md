@@ -59,4 +59,5 @@ Think of your last mistake at work. How long passed between when you noticed it 
 - [[how-to-win-friends-and-influence-people]] — the book this chapter belongs to
 - [[carnegie-p3-ch02-never-say-youre-wrong]] — previous chapter: not saying the *other* person is wrong; this one is admitting *you* are
 - [[admitting-mistakes-quickly]] — permanent note extracted from this chapter
+- [[carnegie-p3-ch04-begin-in-a-friendly-way]] — next chapter
 - [[making-people-feel-important]] — explains why the other person turns generous
