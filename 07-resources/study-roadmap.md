@@ -1,28 +1,28 @@
 ---
 tags:
   - roadmap
-updated: 2026-10-18
+updated: 2026-12-13
 ---
 
 ## Where the vault stands
 
 | Area | Notes | State |
 |---|---|---|
-| 01-finance | 0 | Not started. Platzi course captured, but no permanent notes yet |
-| 02-business | 0 | Not started |
-| 03-relationships | 0 | Not started. Carnegie chapter notes are the feeder |
+| 01-finance | 1 (seed) | Started. `projected-personal-cash-flow` from the Platzi course |
+| 02-business | 0 | Not started. Management overlaps with the leadership track below |
+| 03-relationships | 10 (all seed) | Active. All from Carnegie Parts 2-3 |
 | 04-ai-applied | 0 | Not started |
 | 05-decisions | 0 | No decision records |
-| 06-projects | 1 | Personal finance analyzer prompt |
-| 07-resources | 2 literature notes + 4 chapter notes | Carnegie (Part 1 read), Platzi personal finance course |
+| 06-projects | 3 | Personal finance prompts: analyzer, projection, net worth |
+| 07-resources | 2 hubs + 20 chapter/module notes | Carnegie (through Part 3 ch4), Platzi personal finance (all 5 modules) |
 | 08-mental-models | 0 | Not started |
 
-**Biggest gap:** no permanent notes in any area. Both literature notes list candidates in their Gaps sections.
+**Biggest gaps:** every permanent note is still a seed; nothing in 02, 04, 05 or 08; relationship notes rest on one practical source (Carnegie) with no rigorous source yet.
 
 ## In progress
 
-- [[how-to-win-friends-and-influence-people]]: Part 1 done (Rules 1-3). Next is Part 2.
-- [[platzi-personal-finance-ai]]: class 2 reviewed. Concepts still need a rigorous source before they become permanent notes.
+- [[how-to-win-friends-and-influence-people]]: Part 3 ch1-4 done. Next is Part 3 ch5 onward, then Part 4 ("Be a Leader").
+- [[platzi-personal-finance-ai]]: all modules captured. Remaining Gaps candidates (compound interest first) need a rigorous source.
 
 ## Reading track: understanding other people's motivations
 
@@ -41,10 +41,32 @@ Started from Carnegie's Rule 3 (arouse an eager want), which assumes you already
 | 9 | Richard Nisbett and Timothy Wilson, "Telling More Than We Can Know" (*Psychological Review*, 1977) | Rigorous, paper | Why people's stated reasons are unreliable, so behavior beats self-report | stated-vs-revealed-reasons |
 | 10 | Robert Cialdini, *Pre-Suasion* (2016) | Advanced | What shapes a decision before the request is made, and where persuasion research breaks down | pre-suasion |
 
+## Course track: leading a team
+
+Entry point: Carnegie Part 4 ("Be a Leader"). The course turns those principles into team routines; the rigorous sources check them.
+
+**Course:** Platzi, *Curso de Liderazgo* (Leadership Course), instructor Freddy Vega. <https://platzi.com/cursos/liderazgo/> (page read 2026-12-13; publication date not shown). Basic level, 17 classes. The page claims 2 hours of content; the listed class durations sum to 95 min. Practical source: complements, not the origin, of permanent notes.
+
+| Module | Classes | Candidate notes | Rigorous source to pair with |
+|---|---|---|---|
+| 1. Intro: fear makes you a bad leader | 1 | (framing only) | — |
+| 2. Clarity: one metric, one date, one owner | 2-5 | single-success-metric, writing-clearly-with-data | Kosmyna et al., "Your Brain on ChatGPT" (MIT Media Lab, 2025, arXiv preprint, not peer-reviewed) |
+| 3. Truth: it cannot appear where there is fear | 6-8 | psychological-safety | Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams" (*Administrative Science Quarterly*, 1999); *The Fearless Organization* (2018) |
+| 4. Speed: urgency, not haste | 9-10 | reversible-vs-irreversible-decisions, delete-before-automating | Links to 04-ai-applied (automate only what survives deletion) |
+| 5. People: attitude over skill | 11-15 | situational-leadership, one-on-one-meetings, grow-coaching-model | Thompson and Vecchio, "Situational Leadership Theory: A Test of Three Versions" (*Leadership Quarterly*, 2009); Steven Rogelberg, *Glad We Met* (2024); John Whitmore, *Coaching for Performance* |
+| 6. Closing | 16-17 | (one-page commitment as a Daily Practice drill) | — |
+
+**Scope:** ~1.5 h of video, ~6 chapter notes (one per module, module 1 and 6 can merge), 4-6 permanent notes. About 2 weeks at a relaxed pace.
+
+**Watch for:** the course says the situational leadership evidence is weak (class 12). Good: write that note as "what the model claims vs. what the tests show".
+
 ## Recommended next steps
 
-1. Finish Carnegie Part 2 as chapter notes.
-2. Write the first permanent note: **interests vs. positions** in `03-relationships/professional/`, from *Getting to Yes*.
-3. Read Cialdini's *Influence* to check Carnegie's Rules 1-3 against experiments.
-4. Read *Self-Determination Theory* together with *Drive*. Then write a mental-model note on **incentives**, from Munger.
-5. On the finance side, pick one Platzi gap (compound interest is the top priority) and write it from a rigorous source.
+1. Finish Carnegie Part 3, then Part 4 ("Be a Leader") as chapter notes. Part 4 is the bridge into the leadership course.
+2. Capture the Platzi Leadership Course with `/literature` (hub + module notes).
+3. Write **psychological safety** from Edmondson as the first rigorous leadership note in `03-relationships/professional/`.
+4. Write **interests vs. positions** from *Getting to Yes*.
+5. Read Cialdini's *Influence* to check Carnegie's Rules against experiments.
+6. Write a mental-model note on **incentives** (Munger), the first note in `08-mental-models/`.
+7. On the finance side, write **compound interest** from a rigorous source.
+8. Promote the strongest relationship seeds to `status/growing` once each links to a rigorous source.
