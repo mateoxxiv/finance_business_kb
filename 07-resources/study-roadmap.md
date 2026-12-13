@@ -45,7 +45,7 @@ Started from Carnegie's Rule 3 (arouse an eager want), which assumes you already
 
 Entry point: Carnegie Part 4 ("Be a Leader"). The course turns those principles into team routines; the rigorous sources check them.
 
-**Course:** Platzi, *Curso de Liderazgo* (Leadership Course), instructor Freddy Vega. <https://platzi.com/cursos/liderazgo/> (page read 2026-12-13; publication date not shown). Basic level, 17 classes. The page claims 2 hours of content; the listed class durations sum to 95 min. Practical source: complements, not the origin, of permanent notes.
+**Course:** [[platzi-leadership]], Platzi *Curso de Liderazgo* (Leadership Course), instructor Freddy Vega. <https://platzi.com/cursos/liderazgo/> (page read 2026-12-13; publication date not shown). Basic level, 17 classes. The page claims 2 hours of content; the listed class durations sum to 95 min. Practical source: complements, not the origin, of permanent notes.
 
 | Module | Classes | Candidate notes | Rigorous source to pair with |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Entry point: Carnegie Part 4 ("Be a Leader"). The course turns those principles 
 ## Recommended next steps
 
 1. Finish Carnegie Part 3, then Part 4 ("Be a Leader") as chapter notes. Part 4 is the bridge into the leadership course.
-2. Capture the Platzi Leadership Course with `/literature` (hub + module notes).
+2. Watch the Platzi Leadership Course ([[platzi-leadership]], hub created) and write one module note per module.
 3. Write **psychological safety** from Edmondson as the first rigorous leadership note in `03-relationships/professional/`.
 4. Write **interests vs. positions** from *Getting to Yes*.
 5. Read Cialdini's *Influence* to check Carnegie's Rules against experiments.
