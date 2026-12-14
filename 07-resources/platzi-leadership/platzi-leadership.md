@@ -29,7 +29,7 @@ Each module gets its own chapter note in this folder when it is watched. Tools (
 | 5 | 11-15 (26 min) | People: attitude over skill. Situational leadership and its evidence. One-on-ones, GROW, Rogelberg on frequency. Shielding the team. Letting people go | [[leadership-m05-people]] | [[situational-leadership]], [[one-on-one-meetings]], [[grow-coaching-model]] |
 | 6 | 16-17 (8 min) | Closing: review the principles. Write a one-page commitment | [[leadership-m06-closing]] | — |
 
-No module has been watched yet. The chapter notes above are placeholders until then.
+Module 1 has been read (from the written lesson summary on 2026-12-13). The other chapter notes are placeholders. On the public page, classes 4-17 require a subscription.
 
 ---
 
@@ -103,6 +103,7 @@ Write these from the rigorous source listed, not from the course alone.
 - [[grow-coaching-model]] — Goal, Reality, Options, Will: Whitmore, *Coaching for Performance*
 - [[single-success-metric]] — one metric, one date, one owner. Compare with OKRs (Doerr, *Measure What Matters*, 2018)
 - [[reversible-vs-irreversible-decisions]] — deciding fast when a mistake is cheap to undo. Possible home in `08-mental-models/`
+- [[span-of-control]] — how many direct reports one manager can lead well. Module 1 claims a rise from 6-8 to 12-15 (unverified)
 
 ---
 
