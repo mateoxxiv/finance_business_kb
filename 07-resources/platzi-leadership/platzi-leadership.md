@@ -23,13 +23,13 @@ Each module gets its own chapter note in this folder when it is watched. Tools (
 | Module | Classes | Topic | Chapter note | Vault notes |
 |---|---|---|---|---|
 | 1 | 1 (6 min) | Why fear makes you a bad leader | [[leadership-m01-fear-and-leadership]] | — |
-| 2 | 2-5 (23 min) | Clarity: one metric, one date, one owner. Voting to prioritize. Writing clearly with data. MIT study on writing with AI | [[leadership-m02-clarity]] | [[single-success-metric]] |
+| 2 | 2-5 (23 min) | Clarity: one metric, one date, one owner. Voting to prioritize. Writing clearly with data. MIT study on writing with AI | [[leadership-m02-clarity]] | [[single-success-metric]], [[leading-vs-lagging-indicators]], [[paired-indicators]], [[goodharts-law]] |
 | 3 | 6-8 (21 min) | Truth: psychological safety with high standards. Self-regulation "above the line". Raw data | [[leadership-m03-truth]] | [[psychological-safety]] |
 | 4 | 9-10 (11 min) | Speed: urgency, not haste. Delete before you simplify or automate | [[leadership-m04-speed]] | [[reversible-vs-irreversible-decisions]] |
 | 5 | 11-15 (26 min) | People: attitude over skill. Situational leadership and its evidence. One-on-ones, GROW, Rogelberg on frequency. Shielding the team. Letting people go | [[leadership-m05-people]] | [[situational-leadership]], [[one-on-one-meetings]], [[grow-coaching-model]] |
 | 6 | 16-17 (8 min) | Closing: review the principles. Write a one-page commitment | [[leadership-m06-closing]] | — |
 
-Module 1 has been read (from the written lesson summary on 2026-12-13). The other chapter notes are placeholders. On the public page, classes 4-17 require a subscription.
+Read so far (from the written lesson summaries, 2026-12-13): module 1, and class 2 of module 2. The other chapter notes are placeholders. On the public page, classes 3-17 require a subscription.
 
 ---
 
@@ -102,6 +102,9 @@ Write these from the rigorous source listed, not from the course alone.
 - [[one-on-one-meetings]] — purpose, frequency, and agenda: Rogelberg, *Glad We Met* (2024)
 - [[grow-coaching-model]] — Goal, Reality, Options, Will: Whitmore, *Coaching for Performance*
 - [[single-success-metric]] — one metric, one date, one owner. Compare with OKRs (Doerr, *Measure What Matters*, 2018)
+- [[leading-vs-lagging-indicators]] — metrics that warn early versus metrics that report results: Grove, *High Output Management* (1983)
+- [[paired-indicators]] — pairing a metric with its counter-effect so it cannot be gamed: Grove (1983)
+- [[goodharts-law]] — a measure that becomes a target stops measuring well. Home in `08-mental-models/`
 - [[reversible-vs-irreversible-decisions]] — deciding fast when a mistake is cheap to undo. Possible home in `08-mental-models/`
 - [[span-of-control]] — how many direct reports one manager can lead well. Module 1 claims a rise from 6-8 to 12-15 (unverified)
 
