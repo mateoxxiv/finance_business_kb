@@ -50,7 +50,7 @@ Entry point: Carnegie Part 4 ("Be a Leader"). The course turns those principles 
 | Module | Classes | Candidate notes | Rigorous source to pair with |
 |---|---|---|---|
 | 1. Intro: fear makes you a bad leader | 1 | (framing only) | — |
-| 2. Clarity: one metric, one date, one owner | 2-5 | single-success-metric, writing-clearly-with-data | Kosmyna et al., "Your Brain on ChatGPT" (MIT Media Lab, 2025, arXiv preprint, not peer-reviewed) |
+| 2. Clarity: one metric, one date, one owner | 2-5 | single-success-metric, leading-vs-lagging-indicators, paired-indicators, goodharts-law, writing-clearly-with-data | Andy Grove, *High Output Management* (1983), cited in class 2; Kosmyna et al., "Your Brain on ChatGPT" (MIT Media Lab, 2025, arXiv preprint, not peer-reviewed) |
 | 3. Truth: it cannot appear where there is fear | 6-8 | psychological-safety | Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams" (*Administrative Science Quarterly*, 1999); *The Fearless Organization* (2018) |
 | 4. Speed: urgency, not haste | 9-10 | reversible-vs-irreversible-decisions, delete-before-automating | Links to 04-ai-applied (automate only what survives deletion) |
 | 5. People: attitude over skill | 11-15 | situational-leadership, one-on-one-meetings, grow-coaching-model | Thompson and Vecchio, "Situational Leadership Theory: A Test of Three Versions" (*Leadership Quarterly*, 2009); Steven Rogelberg, *Glad We Met* (2024); John Whitmore, *Coaching for Performance* |
@@ -60,13 +60,16 @@ Entry point: Carnegie Part 4 ("Be a Leader"). The course turns those principles 
 
 **Watch for:** the course says the situational leadership evidence is weak (class 12). Good: write that note as "what the model claims vs. what the tests show".
 
+**Book to read with the course:** Andy Grove, *High Output Management* (1983; reissued 1995 and 2015). Grove was Intel's CEO. Class 2 cites him for choosing the metric that warns first, and the book also covers pairing indicators. It is a primary source written from practice, which makes it the rigorous base for the clarity notes. It also covers one-on-ones and meetings, which links to module 5. Scope: one hub plus about 6-8 chapter notes, roughly 3 weeks.
+
 ## Recommended next steps
 
 1. Finish Carnegie Part 3, then Part 4 ("Be a Leader") as chapter notes. Part 4 is the bridge into the leadership course.
 2. Watch the Platzi Leadership Course ([[platzi-leadership]], hub created) and write one module note per module.
-3. Write **psychological safety** from Edmondson as the first rigorous leadership note in `03-relationships/professional/`.
-4. Write **interests vs. positions** from *Getting to Yes*.
-5. Read Cialdini's *Influence* to check Carnegie's Rules against experiments.
-6. Write a mental-model note on **incentives** (Munger), the first note in `08-mental-models/`.
-7. On the finance side, write **compound interest** from a rigorous source.
-8. Promote the strongest relationship seeds to `status/growing` once each links to a rigorous source.
+3. Read Grove's *High Output Management* alongside module 2. Write **leading vs. lagging indicators** and **paired indicators** from it.
+4. Write **psychological safety** from Edmondson as the first rigorous leadership note in `03-relationships/professional/`.
+5. Write **interests vs. positions** from *Getting to Yes*.
+6. Read Cialdini's *Influence* to check Carnegie's Rules against experiments.
+7. Write a mental-model note on **incentives** (Munger), the first note in `08-mental-models/`.
+8. On the finance side, write **compound interest** from a rigorous source.
+9. Promote the strongest relationship seeds to `status/growing` once each links to a rigorous source.
