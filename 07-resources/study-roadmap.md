@@ -60,7 +60,7 @@ Entry point: Carnegie Part 4 ("Be a Leader"). The course turns those principles 
 
 **Watch for:** the course says the situational leadership evidence is weak (class 12). Good: write that note as "what the model claims vs. what the tests show".
 
-**Book to read with the course:** Andy Grove, *High Output Management* (1983; reissued 1995 and 2015). Grove was Intel's CEO. Class 2 cites him for choosing the metric that warns first, and the book also covers pairing indicators. It is a primary source written from practice, which makes it the rigorous base for the clarity notes. It also covers one-on-ones and meetings, which links to module 5. Scope: one hub plus about 6-8 chapter notes, roughly 3 weeks.
+**Book to read with the course:** Andy Grove, *High Output Management* (1983; reissued 1995 and 2015). Grove was Intel's CEO. Class 2 cites him for choosing the metric that warns first, and the book also covers pairing indicators. It is the original source for these ideas and much stronger than the course. But it draws on Grove's own experience at Intel, not on research, so pair the notes with Locke and Latham's goal-setting research (2002) where possible. It also covers one-on-ones and meetings, which links to module 5. Scope: one hub plus about 6-8 chapter notes, roughly 3 weeks.
 
 ## Recommended next steps
 
